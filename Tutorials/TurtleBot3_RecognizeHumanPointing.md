@@ -1,0 +1,36 @@
+# TurtleBot3 recognizes human pointing direction
+
+In this example, TurtleBot3 recognizes the pointing direction of the human avatar and rotates the Manipulator in that direction.
+
+## Startup Procedure
+
+Start the Ubuntu side and then the Windows side.
+
+### Ubuntu side startup procedure
+
+Open a new terminal and run the following command:
+```sh
+roslaunch sigverse_turtlebot3_open_manipulator recognize_pointed_direction.launch
+```
+
+### Windows side startup procedure
+
+Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/Pointing(.unity)] scene with reference to [[here|TutorialUsingROS#unity-scene-execution]].
+
+
+## Run
+
+When you press the left and right arrow keys after focusing on the Unity window, the right hand of the human character moves.   
+Then press the Space key and TurtleBot3 will rotate the Manipulator in the direction that the human character points.
+
+If you want to finish, stop the Unity side and then the ROS side.
+
+Ubuntu side (The details may differ from the latest version)
+![TurtleBot3PointingUbuntu](./Tutorials/images/TurtleBot3PointingUbuntu.png)
+
+Windows side (The details may differ from the latest version)
+![TurtleBot3PointingWindows](./Tutorials/images/TurtleBot3PointingWindows.png)
+
+---
+**Reference Video**  
+[![Movie](https://img.youtube.com/vi/Fkb2CMNixvI/0.jpg)](https://www.youtube.com/watch?v=Fkb2CMNixvI)
