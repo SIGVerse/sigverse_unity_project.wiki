@@ -15,7 +15,7 @@ roslaunch sigverse_turtlebot3_open_manipulator recognize_pointed_direction.launc
 
 ### Windows side startup procedure
 
-Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/Pointing(.unity)] scene with reference to [[here|TutorialUsingROS#unity-scene-execution]].
+Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/Pointing(.unity)] scene with reference to [[here|Tutorial-using-ROS#unity-scene-execution]].
 
 
 ## Run

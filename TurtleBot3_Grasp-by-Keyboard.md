@@ -18,7 +18,7 @@ roslaunch sigverse_turtlebot3_open_manipulator grasping_teleop_key.launch
 
 ### Windows side startup procedure
 
-Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/OpenManipulator(.unity)] scene with reference to [[here|TutorialUsingROS#unity-scene-execution]].
+Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/OpenManipulator(.unity)] scene with reference to [[here|Tutorial-using-ROS#unity-scene-execution]].
 
 
 ## Run

@@ -47,7 +47,7 @@ Please install [VIVE Software](https://www.vive.com/us/setup) to use VIVE Headse
 ## Prerequisites for Robot (ROS)
 
 - Windows environment and Ubuntu environment   
-See [[here|TutorialUsingROS#system-requirements]] for details.
+See [[here|Tutorial-using-ROS#system-requirements]] for details.
 
 
 # Environment Construction
@@ -188,7 +188,7 @@ To solve this problem, you may need to run the robot side in the Unity editor or
 ### Windows startup procedure
 
 1. Launch SteamVR and the VR software to make the VR headset ready for use.
-1. Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVR(.unity)] scene with reference to [[here|TutorialUsingROS#unity-scene-execution]].
+1. Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVR(.unity)] scene with reference to [[here|Tutorial-using-ROS#unity-scene-execution]].
 1. Click the [Human] button to log in as a human.
 1. If the robot is not logged in, wait for the robot to log in.
 
@@ -243,7 +243,7 @@ roslaunch sigverse_hsr_teleop_key teleop_key_with_rviz.launch
 
 ### Windows startup procedure
 
-1. Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVR(.unity)] scene with reference to [[here|TutorialUsingROS#unity-scene-execution]].
+1. Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVR(.unity)] scene with reference to [[here|Tutorial-using-ROS#unity-scene-execution]].
 1. Click the [Robot] button to log in as a robot.
 1. If a human is not logged in, wait for the human to log in.
 

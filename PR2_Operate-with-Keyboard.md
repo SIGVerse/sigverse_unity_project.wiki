@@ -18,7 +18,7 @@ roslaunch sigverse_pr2_teleop_key teleop_key_with_rviz.launch
 
 ### Windows side startup procedure
 
-Start the [Assets/SIGVerse/ExampleScenes/PR2/Pr2Teleop(.unity)] scene with reference to [[here|TutorialUsingROS#unity-scene-execution]].
+Start the [Assets/SIGVerse/ExampleScenes/PR2/Pr2Teleop(.unity)] scene with reference to [[here|Tutorial-using-ROS#unity-scene-execution]].
 
   * A room will appear when you start. The room is randomly selected from 4 types.
 
