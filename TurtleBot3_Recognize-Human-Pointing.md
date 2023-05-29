@@ -26,10 +26,10 @@ Then press the Space key and TurtleBot3 will rotate the Manipulator in the direc
 If you want to finish, stop the Unity side and then the ROS side.
 
 Ubuntu side (The details may differ from the latest version)
-![TurtleBot3PointingUbuntu](./Tutorials/images/TurtleBot3PointingUbuntu.png)
+![TurtleBot3PointingUbuntu](./images/TurtleBot3PointingUbuntu.png)
 
 Windows side (The details may differ from the latest version)
-![TurtleBot3PointingWindows](./Tutorials/images/TurtleBot3PointingWindows.png)
+![TurtleBot3PointingWindows](./images/TurtleBot3PointingWindows.png)
 
 ---
 **Reference Video**  

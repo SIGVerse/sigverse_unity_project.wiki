@@ -13,7 +13,7 @@ You can operate the movement of the avatar by pressing arrow keys on the keyboar
 
 The following screen will be displyed at the operation.
 
-![First Person View Walk](./Tutorials/images/FirstPersonViewWalk.png)
+![First Person View Walk](./images/FirstPersonViewWalk.png)
 
 ## Note
 - If the avatar does not move forward when you press the up key, launching the Unity editor as an administrator may work.

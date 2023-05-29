@@ -36,10 +36,10 @@ If you want to finish, stop the Unity side and then the ROS side.
 
 
 Ubuntu side (The details may differ from the latest version)
-![TIAGoCleanupUbuntu](./Tutorials/images/TIAGoCleanupUbuntu.png)
+![TIAGoCleanupUbuntu](./images/TIAGoCleanupUbuntu.png)
 
 Windows side (The details may differ from the latest version)
-![TIAGoCleanupWindows](./Tutorials/images/TIAGoCleanupWindows.png)
+![TIAGoCleanupWindows](./images/TIAGoCleanupWindows.png)
 
 ---
 **Reference Video**  

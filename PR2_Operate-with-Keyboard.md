@@ -31,10 +31,10 @@ You can control PR2 by keyboard operation on the teleop_key.launch terminal.
 If you want to finish, stop the Unity side and then the ROS side.
 
 Ubuntu side (teleop_key_with_rviz.launch) (The details may differ from the latest version)
-![PR2TeleopKeyUbuntu](./Tutorials/images/PR2TeleopKeyUbuntu.png)
+![PR2TeleopKeyUbuntu](./images/PR2TeleopKeyUbuntu.png)
 
 Windows side (The details may differ from the latest version)
-![PR2TeleopKeyWindows](./Tutorials/images/PR2TeleopKeyWindows.png)
+![PR2TeleopKeyWindows](./images/PR2TeleopKeyWindows.png)
 
 
 ---

@@ -38,10 +38,10 @@ If you want to finish, stop the Unity side and then the ROS side.
 
 
 Ubuntu side (The details may differ from the latest version)
-![HSRCleanupUbuntu](./Tutorials/images/HSRCleanupUbuntu.png)
+![HSRCleanupUbuntu](./images/HSRCleanupUbuntu.png)
 
 Windows side (The details may differ from the latest version)
-![HSRCleanupWindows](./Tutorials/images/HSRCleanupWindows.png)
+![HSRCleanupWindows](./images/HSRCleanupWindows.png)
 
 ---
 **Reference Video**  

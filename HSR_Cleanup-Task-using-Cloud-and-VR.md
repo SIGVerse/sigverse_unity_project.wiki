@@ -7,7 +7,7 @@ The robot logs in to the virtual space using Windows + Ubuntu (ROS: Robot Operat
 
 Humans and robots (ROS) are connected via the Internet and can communicate in the same virtual space.
 
-![CleanupUsingCloudAndVR_Overview](./Tutorials/images/CleanupUsingCloudAndVR_Overview.png)
+![CleanupUsingCloudAndVR_Overview](./images/CleanupUsingCloudAndVR_Overview.png)
 
 
 # Prerequisites
@@ -94,7 +94,7 @@ The following should be unchecked when importing because these conflicts with ot
     - Photon/PhotonLibs/WebSocket/websocket-sharp.dll
     - Photon/PhotonUnityNetworking/Demos
     - SteamVR  
-![ImportPUN](./Tutorials/images/ImportPUN.png)
+![ImportPUN](./images/ImportPUN.png)
 1. In the "PUN Setup" window, please [Skip] and then [Close].
 
 
@@ -102,7 +102,7 @@ The following should be unchecked when importing because these conflicts with ot
 
 1. Click [SIGVerse]-[SIGVerse Settings] to open the SIGVerse settings.
 1. Check [Use SteamVR] and [Use PUN] in [Define symbols Settings].
-![SIGVerseSettingsSteamVRPUN](./Tutorials/images/SIGVerseSettingsSteamVRPUN.png)
+![SIGVerseSettingsSteamVRPUN](./images/SIGVerseSettingsSteamVRPUN.png)
 
 
 ## 4a. Build Cloud environment
@@ -118,13 +118,13 @@ The cloud environment construction procedure is as follows:
     1. Click [CREATE] button.
     1. Check that the PUN app is added to the dashboard app list, and write down the "App ID".   
 (The App ID is 36 digits. Click to display all digits.)  
-![PhotonAppId](./Tutorials/images/PhotonAppId.png)
+![PhotonAppId](./images/PhotonAppId.png)
 1. Configure the PUN settings.
     1. Open the SIGVerse project in Unity.
     1. Click [Window]-[Photon Unity Networking]-[PUN Wizard].
     1. Click [Locate PhotonServerSettings].
     1. Enter the above "App ID" in the [Server/Cloud Settings]-[App Id PUN] field.
-![PhotonServerSettingsForCloud](./Tutorials/images/PhotonServerSettingsForCloud.png)
+![PhotonServerSettingsForCloud](./images/PhotonServerSettingsForCloud.png)
 1. Click [Assets]-[**Reimport All**] in the Unity menu.
 1. Click [Reimport] button to rebuild.
 
@@ -159,7 +159,7 @@ https://doc.photonengine.com/server/current/applications/loadbalancing/applicati
         - Uncheck [Use Name Server]
         - Enter the IP address of Photon Server in [Server]
         - Enter "5055" in [Port].  
-![PhotonServerSettingsForLocalServer](./Tutorials/images/PhotonServerSettingsForLocalServer.png)
+![PhotonServerSettingsForLocalServer](./images/PhotonServerSettingsForLocalServer.png)
 1. Click [Assets]-[**Reimport All**] in the Unity menu.
 1. Click [Reimport] button to rebuild.
 
@@ -193,7 +193,7 @@ To solve this problem, you may need to run the robot side in the Unity editor or
 1. If the robot is not logged in, wait for the robot to log in.
 
 Windows (Login Screen)
-![HSRCleanupVRLogin](./Tutorials/images/HSRCleanupVRLogin.png)
+![HSRCleanupVRLogin](./images/HSRCleanupVRLogin.png)
 
 ## Run
 
@@ -215,7 +215,7 @@ The operation of the VR controller is as follows.
 - When the left stick is pressed, the message "Bad!" is sent to the robot.
 
 Windows (The details may differ from the latest version)
-![HSRCleanupVRHuman](./Tutorials/images/HSRCleanupVRHuman.png)
+![HSRCleanupVRHuman](./images/HSRCleanupVRHuman.png)
 
 **Reference Video**  
 [![Movie](https://img.youtube.com/vi/XhcOVdM-6OI/0.jpg)](https://www.youtube.com/watch?v=XhcOVdM-6OI)
@@ -248,7 +248,7 @@ roslaunch sigverse_hsr_teleop_key teleop_key_with_rviz.launch
 1. If a human is not logged in, wait for the human to log in.
 
 Windows (Login Screen)
-![HSRCleanupVRLogin](./Tutorials/images/HSRCleanupVRLogin.png)
+![HSRCleanupVRLogin](./images/HSRCleanupVRLogin.png)
 
 
 ## Run
@@ -262,10 +262,10 @@ Operate the robot and grasp one of the objects on the desk, then bring it to the
 If you want to finish, stop the Unity side and then the ROS side.
 
 Ubuntu side (The details may differ from the latest version)
-![HSRCleanupVRRobotUbuntu](./Tutorials/images/HSRCleanupVRRobotUbuntu.png)
+![HSRCleanupVRRobotUbuntu](./images/HSRCleanupVRRobotUbuntu.png)
 
 Windows side (Logged in) (The details may differ from the latest version)
-![HSRCleanupVRRobotWindows](./Tutorials/images/HSRCleanupVRRobotWindows.png)
+![HSRCleanupVRRobotWindows](./images/HSRCleanupVRRobotWindows.png)
 
 ---
 **Reference Video**  

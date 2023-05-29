@@ -32,10 +32,10 @@ If you want to finish, stop the Unity side and then the ROS side.
 
 
 Ubuntu side (The details may differ from the latest version)
-![TurtleBot3GraspTeleopUbuntu](./Tutorials/images/TurtleBot3GraspTeleopUbuntu.png)
+![TurtleBot3GraspTeleopUbuntu](./images/TurtleBot3GraspTeleopUbuntu.png)
 
 Windows side (The details may differ from the latest version)
-![TurtleBot3GraspTeleopWindows](./Tutorials/images/TurtleBot3GraspTeleopWindows.png)
+![TurtleBot3GraspTeleopWindows](./images/TurtleBot3GraspTeleopWindows.png)
 
 ---
 **Reference Video**  

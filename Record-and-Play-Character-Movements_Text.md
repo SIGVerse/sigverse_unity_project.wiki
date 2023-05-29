@@ -21,7 +21,7 @@ Execute the example scene according to the following steps.
 1. Click the [Stop] button to stop recording to a text file.
 
 Screenshot of the example scene. (It might differ from the latest version)
-![PlaybackTextRecording](./Tutorials/images/PlaybackTextRecording.png)
+![PlaybackTextRecording](./images/PlaybackTextRecording.png)
 
 ## Playback from the text file
 
@@ -32,7 +32,7 @@ Screenshot of the example scene. (It might differ from the latest version)
 1. When the [Stop] button is pressed or the recording time elapses, playback ends.
 
 Screenshot of the example scene. (It might differ from the latest version)
-![PlaybackTextRecording](./Tutorials/images/PlaybackTextPlaying.png)
+![PlaybackTextRecording](./images/PlaybackTextPlaying.png)
 
 ---
 

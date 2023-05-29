@@ -79,13 +79,13 @@ If you want to finish, stop the Unity side and then the ROS side.
 
 
 Ubuntu side (The details may differ from the latest version)
-![TurtleBot3GraspAutoUbuntu](./Tutorials/images/TurtleBot3GraspAutoUbuntu.png)
+![TurtleBot3GraspAutoUbuntu](./images/TurtleBot3GraspAutoUbuntu.png)
 
 Windows side (The details may differ from the latest version)
-![TurtleBot3GraspAutoWindows](./Tutorials/images/TurtleBot3GraspAutoWindows.png)
+![TurtleBot3GraspAutoWindows](./images/TurtleBot3GraspAutoWindows.png)
 
 Windows side (grasped "clock") (The details may differ from the latest version)
-![TurtleBot3GraspAutoWindowsGrasping](./Tutorials/images/TurtleBot3GraspAutoWindowsGrasping.png)
+![TurtleBot3GraspAutoWindowsGrasping](./images/TurtleBot3GraspAutoWindowsGrasping.png)
 
 ---
 **Reference Video**  

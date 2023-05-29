@@ -35,10 +35,10 @@ If you want to finish, stop the Unity side and then the ROS side.
 
 
 Ubuntu side (The details may differ from the latest version)
-![TurtleBot3SlamUbuntu](./Tutorials/images/TurtleBot3SlamUbuntu.png)
+![TurtleBot3SlamUbuntu](./images/TurtleBot3SlamUbuntu.png)
 
 Windows side (The details may differ from the latest version)
-![TurtleBot3SlamWindows](./Tutorials/images/TurtleBot3SlamWindows.png)
+![TurtleBot3SlamWindows](./images/TurtleBot3SlamWindows.png)
 
 
 ---

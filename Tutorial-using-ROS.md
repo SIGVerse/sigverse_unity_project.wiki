@@ -12,7 +12,7 @@ The requirements for Windows can be found at [[here|Tutorial#System Requirements
 
 The ROS requirement is that the OS is **Ubuntu 20.04** and ROS [Distribution](http://wiki.ros.org/Distributions) is **Noetic Ninjemys**.
 
-![RobotOperationUsingROS](./Tutorials/images/RobotOperationUsingROS.png)
+![RobotOperationUsingROS](./images/RobotOperationUsingROS.png)
 
 
 # Build Windows Environment
@@ -153,7 +153,7 @@ hostname -I
 4. Enter the IP address of Ubuntu side in [Config file Settings]-[Rosbridge IP].   
 (You can also change [Rosbridge Port] and [SIGVerse Bridge Port] in the same way.)
 
-![SIGVerseSettings](./Tutorials/images/SIGVerseSettings.png)
+![SIGVerseSettings](./images/SIGVerseSettings.png)
 
 The Unity scene is executed as follows:
 1. Double-click [Assets/SIGVerse/ExampleScenes/xxxxx/yyyyy(.unity)] on the [Project] tab to open the target scene.

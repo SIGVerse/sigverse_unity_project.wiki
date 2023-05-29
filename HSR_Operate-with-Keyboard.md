@@ -33,10 +33,10 @@ If you want to finish, stop the Unity side and then the ROS side.
 
 
 Ubuntu side (teleop_key_with_rviz.launch) (The details may differ from the latest version)
-![HSRTeleopKeyUbuntu](./Tutorials/images/HSRTeleopKeyUbuntu.png)
+![HSRTeleopKeyUbuntu](./images/HSRTeleopKeyUbuntu.png)
 
 Windows side (The details may differ from the latest version)
-![HSRTeleopKeyWindows](./Tutorials/images/HSRTeleopKeyWindows.png)
+![HSRTeleopKeyWindows](./images/HSRTeleopKeyWindows.png)
 
 
 ---
