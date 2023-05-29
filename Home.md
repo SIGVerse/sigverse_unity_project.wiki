@@ -57,4 +57,4 @@ Since sigverse_rosbridge is in BSON format, it is possible to send and receive b
 
 
 # Tutorial
-Tutorial is explained on [[here|Tutorial]].
+The tutorial is [[here|Tutorial]].
