@@ -59,7 +59,7 @@ Please use with caution.
 ```sh
 wget https://raw.githubusercontent.com/SIGVerse/docker-ros/main/noetic/sigverse_setup.sh
 chmod +x sigverse_setup.sh
-. /sigverse_setup.sh
+./sigverse_setup.sh
 source ~/.bashrc
 ```
 
