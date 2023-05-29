@@ -8,7 +8,7 @@
     * [[(TurtleBot3)Grasp by Keyboard|TurtleBot3_GraspByKeyboard]]
     * [[(TurtleBot3)Grasp Automatically|TurtleBot3_GraspAutomatically]] #darknet_ros(YOLO)
     * [[(TurtleBot3)SLAM|TurtleBot3_SLAM]]
-    * [[(TurtleBot3)Recognize Human Pointing|TurtleBot3_Recognize-Human-pointing]]
+    * [[TurtleBot3_Recognize-Human-Pointing]]
     * [[(PR2)Operate with Keyboard|PR2_OperateWithKeyboard]]
     * [[(HSR)Operate with Keyboard|HSR_OperateWithKeyboard]]
     * [[(HSR)Cleanup Task|HSR_CleanupTask]]
