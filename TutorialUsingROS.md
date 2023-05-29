@@ -46,7 +46,7 @@ And also set the settings to use the Enhanced keyboard.
 
 
 ## Install ROS Noetic Ninjemys
-Run [the ROS Installation page](http://wiki.ros.org/noetic/Installation/Ubuntu) up to section 1.6 to install ROS.   
+Run [the ROS Installation page](http://wiki.ros.org/noetic/Installation/Ubuntu) up to section 1.6.1 to install ROS.   
 Then follow chapter 3 of the [ROS tutorial](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) to create a ROS workspace.
 
 
