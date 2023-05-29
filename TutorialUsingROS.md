@@ -34,7 +34,7 @@ And the Docker may have problems coexisting with VMware. Please note this.
 The procedure for building an Ubuntu environment using VMware is as follows.
 
 1. Download VMware Workstation Player.  
-https://my.vmware.com/web/vmware/downloads/info/slug/desktop_end_user_computing/vmware_workstation_player/16_0
+https://my.vmware.com/web/vmware/downloads/info/slug/desktop_end_user_computing/vmware_workstation_player/17_0
 1. Download Iso file of Ubuntu 20.04.4 LTS.  
 http://releases.ubuntu.com/focal/
 1. Launch VMware Workstation Player.
