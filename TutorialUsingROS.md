@@ -35,11 +35,11 @@ The procedure for building an Ubuntu environment using VMware is as follows.
 
 1. Download VMware Workstation Player.  
 https://my.vmware.com/web/vmware/downloads/info/slug/desktop_end_user_computing/vmware_workstation_player/17_0
-1. Download Iso file of Ubuntu 20.04.4 LTS.  
+1. Download the iso file of Ubuntu 20.04.4 LTS.  
 http://releases.ubuntu.com/focal/
 1. Launch VMware Workstation Player.
 1. Click [Create a New Virtual Machine].
-1. Use [Installer disc image file(iso):] and select ubuntu-20.04.4-desktop-amd64.iso.
+1. Use [Installer disc image file(iso):] and select ubuntu-20.04.x-desktop-amd64.iso.
 1. Recommend to check "Store virtual disk as a single file" on Specify Disk Capacity window.
 1. After you have finished creating the VM, adjust the memory and processors in the Virtual Machine Settings of VMware Workstation Player.  
 And also set the settings to use the Enhanced keyboard.
