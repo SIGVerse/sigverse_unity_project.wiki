@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Tutorial]]
   * [[Tutorial-without-ROS]]
-    * [[Control of a human avatar by keyboard|Control-of-a-Human-Avatar-by-Keyboard]]
+    * [[Control-of-a-Human-Avatar-by-Keyboard]]
     * [[Record and Play Character Movement (Save to Text file)|Record-and-Play-Character-Movements_Text]]
     * [[Record and Play Character Movement (Save to MySQL)|Record-and-Play-Character-Movements_MySQL]]
   * [[Tutorial-using-ROS]]
