@@ -39,8 +39,8 @@ Please unzip it to a short directory such as "C:\SIGVerse".
 # Tutorials
 ## Tutorials without ROS
 
-Tutorials without ROS are explained on [[here|TutorialWithoutROS]].
+Tutorials without ROS are [[here|TutorialWithoutROS]].
 
 ## Tutorials using ROS
 
-Tutorials using ROS are explained on [[here|TutorialUsingROS]].
+Tutorials using ROS are [[here|TutorialUsingROS]].
