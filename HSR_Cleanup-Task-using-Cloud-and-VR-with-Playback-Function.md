@@ -1,7 +1,7 @@
 # Overview
 This example records and plays back the motions of a human, a robot, and several objects.  
-A record/playback function for motions and messages has been added to [[(HSR)Cleanup Task using Cloud and VR|HSR_CleanupTaskUsingCloudAndVR]].  
-Please try [[(HSR)Cleanup Task using Cloud and VR|HSR_CleanupTaskUsingCloudAndVR]] first.  
+A record/playback function for motions and messages has been added to [[(HSR)Cleanup Task using Cloud and VR|HSR_Cleanup-Task-using-Cloud-and-VR]].  
+Please try [[(HSR)Cleanup Task using Cloud and VR|HSR_Cleanup-Task-using-Cloud-and-VR]] first.  
 
 A record/playback button has been added to the upper right of the screen.   
 Motions and messages are recorded in a text file.
@@ -10,16 +10,16 @@ Motions and messages are recorded in a text file.
 
 
 # Prerequisites
-Please refer [[the prerequisites of (HSR)Cleanup Task using Cloud and VR|HSR_CleanupTaskUsingCloudAndVR#prerequisites]].
+Please refer [[the prerequisites of (HSR)Cleanup Task using Cloud and VR|HSR_Cleanup-Task-using-Cloud-and-VR#prerequisites]].
 
 # Environments
-Please refer [[the environment construction of (HSR)Cleanup Task using Cloud and VR|HSR_CleanupTaskUsingCloudAndVR#environment-construction]].
+Please refer [[the environment construction of (HSR)Cleanup Task using Cloud and VR|HSR_Cleanup-Task-using-Cloud-and-VR#environment-construction]].
 
 
 # Execution Procedure
 ## Recording Procedure
 
-1. Launch the human (VR) side and robot (ROS) side according to [[the execution procedure of (HSR)Cleanup Task using Cloud and VR|HSR_CleanupTaskUsingCloudAndVR#execution-procedure]].
+1. Launch the human (VR) side and robot (ROS) side according to [[the execution procedure of (HSR)Cleanup Task using Cloud and VR|HSR_Cleanup-Task-using-Cloud-and-VR#execution-procedure]].
     - Human (VR) side execution procedure  
 Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVRwithMotionRecorder(.unity)] scene
     - Robot (ROS) side execution procedure
