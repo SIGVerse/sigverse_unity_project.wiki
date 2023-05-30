@@ -111,7 +111,7 @@ The free plan of Photon Cloud can connect up to 20 people at the same time. See 
 https://www.photonengine.com/pun/pricing
 
 The cloud environment construction procedure is as follows:
-1. Sign in to [Photon official site](https://www.photonengine.com/){:target="_blank"}.
+1. Sign in to [Photon official site](https://www.photonengine.com/).
 1. Get application ID.
     1. Click [CREATE A NEW APP] button on the dashboard after signing in.
     1. Set [Photon Type] to "Photon PUN" and set the application name. (For example, the application name is "CleanupVR")
