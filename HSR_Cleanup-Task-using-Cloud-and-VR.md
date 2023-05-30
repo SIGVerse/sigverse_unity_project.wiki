@@ -79,7 +79,7 @@ Confirmed with version **2.7.3**.
 1. Click [Edit]-[Project Settings...].
 1. Check [XR Plug-in Management]-[Plug-in Providers]-[OpenVR Loader].   
     * If you have checked [Oculus], please uncheck that checkbox.   
-    * Do NOT check the [Initialize XR on Startup] checkbox.
+    * Do **NOT** check the [Initialize XR on Startup] checkbox.
 
 ### Import the PUN 2 - FREE (Photon Unity Networking)
 
