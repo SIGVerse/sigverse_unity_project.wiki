@@ -14,7 +14,7 @@
     * [[(HSR) Cleanup Task|HSR_Cleanup-Task]]
     * [[(HSR) Cleanup Task using Cloud and VR|HSR_Cleanup-Task-using-Cloud-and-VR]] #Cloud, VR
     * [[(HSR) Cleanup Task using Cloud and VR with Playback Function|HSR_Cleanup-Task-using-Cloud-and-VR-with-Playback-Function]] #Cloud, VR
-    * [[(HSR) Cleanup Task using Cloud and VR (PUN2 & SteamVR)|HSR_Cleanup-Task-using-Cloud-and-VR_PunSteamVR]] #Cloud, VR
-    * [[(HSR) Cleanup Task using Cloud and VR with Playback Function (PUN2 & SteamVR)|HSR_Cleanup-Task-using-Cloud-and-VR-with-Playback-Function_PunSteamVR]] #Cloud, VR
+    * ~~[[(HSR) Cleanup Task using Cloud and VR (PUN2 & SteamVR)|HSR_Cleanup-Task-using-Cloud-and-VR_PunSteamVR]]~~ #Cloud, VR
+    * ~~[[(HSR) Cleanup Task using Cloud and VR with Playback Function (PUN2 & SteamVR)|HSR_Cleanup-Task-using-Cloud-and-VR-with-Playback-Function_PunSteamVR]]~~ #Cloud, VR
     * [[(TIAGo) Operate with Keyboard|TIAGo_Operate-with-Keyboard]]
     * [[(TIAGo) Cleanup Task|TIAGo_Cleanup-Task]]
