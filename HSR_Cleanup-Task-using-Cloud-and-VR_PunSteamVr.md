@@ -1,11 +1,4 @@
-```diff
----    Under Construction    Under Construction    Under Construction    Under Construction    ---
----    Under Construction    Under Construction    Under Construction    Under Construction    ---
----    Under Construction    Under Construction    Under Construction    Under Construction    ---
-```
-
 # Overview
-
 
 ```diff
 ---    Since Photon Server is no longer available for free and the SteamVR library has not been updated,     ---
@@ -14,7 +7,6 @@
 <p align="center">
 --> [[(HSR)Cleanup Task using Cloud and VR|HSR_Cleanup-Task-using-Cloud-and-VR]]
 </p>
-
 
 A human and a robot log in to the same virtual space. The human can give a cleanup instruction to the robot by pointing.
 

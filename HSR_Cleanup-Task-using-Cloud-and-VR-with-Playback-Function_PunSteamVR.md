@@ -1,4 +1,13 @@
 # Overview
+
+```diff
+---    Since Photon Server is no longer available for free and the SteamVR library has not been updated,     ---
+---    we recommend a tutorial using the Unity standard features.                                            ---
+```
+<p align="center">
+--> [[(HSR) Cleanup Task using Cloud and VR with Playback Function|HSR_Cleanup-Task-using-Cloud-and-VR-with-Playback-Function]]
+</p>
+
 This example records and plays back the motions of a human, a robot, and several objects.  
 A record/playback function for motions and messages has been added to [[(HSR)Cleanup Task using Cloud and VR (PUN2 & SteamVR)|HSR_Cleanup-Task-using-Cloud-and-VR_PunSteamVR]].  
 Please try [[(HSR)Cleanup Task using Cloud and VR (PUN2 & SteamVR)|HSR_Cleanup-Task-using-Cloud-and-VR_PunSteamVR]] first.  
