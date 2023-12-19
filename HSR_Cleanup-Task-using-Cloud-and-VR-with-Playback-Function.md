@@ -8,6 +8,9 @@ Motions and messages are recorded in a text file.
 
 ![CleanupRec_Overview](./images/CleanupRec_Overview.png)
 
+```diff
+---  Image details may differ from the latest version.  ---
+```
 
 # Prerequisites
 Please refer [[the prerequisites of (HSR)Cleanup Task using Cloud and VR|HSR_Cleanup-Task-using-Cloud-and-VR#prerequisites]].
