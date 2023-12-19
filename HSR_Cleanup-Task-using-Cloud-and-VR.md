@@ -13,6 +13,8 @@ The robot logs in to the virtual space using Windows + Ubuntu (ROS: Robot Operat
 
 Humans and robots (ROS) are connected via the Internet and can communicate in the same virtual space.
 
+This tutorial can be run on a single Windows PC.
+
 ![CleanupUsingCloudAndVR_Overview](./images/CleanupUsingCloudAndVR_Overview.png)
 
 
