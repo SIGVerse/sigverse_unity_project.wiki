@@ -47,7 +47,9 @@ See [[here|Tutorial-using-ROS#system-requirements]] for details.
 ## Set the IP address and port number of the server
 
 Configure the settings in the Unity Transport script attached to the NetworkManager object.  
-Set the IP address of the server in [Address]. If you are checking on a local PC, set it to 127.0.0.1. The default port number is 7777.
+Set the IP address of the server in [Address]. If you are checking on a local PC, set it to 127.0.0.1.  
+The default port number is 7777.
+
 ![UnityTransportSettings](./images/UnityTransportSettings.png)
 
 # Execution Procedure
