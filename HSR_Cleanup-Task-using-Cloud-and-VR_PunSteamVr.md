@@ -30,7 +30,7 @@ https://doc.photonengine.com/en-us/realtime/current/connection-and-authenticatio
 
 ~~Instead of the cloud, you can also build a Photon Server on your local network and use that.~~   
 ~~Photon Server can only be installed on Windows.~~   
-~~https://doc.photonengine.com/en-us/server/current/operations/requirements ~~  
+~~https://doc.photonengine.com/en-us/server/current/operations/requirements~~  
 --> Photon Server is no longer available for free.
 
 * Make sure that anti-virus software does not block communication.
