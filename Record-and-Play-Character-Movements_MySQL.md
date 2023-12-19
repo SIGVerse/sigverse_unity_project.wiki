@@ -8,7 +8,7 @@ If you want to use MySQL, you will need to build a MySQL Server. The details are
 
 1. Install MySQL Community Server. Operation confirmed with version [8.0.25].   
 You can download MySQL product from [here](https://dev.mysql.com/downloads/). (Archived Versions [here](https://downloads.mysql.com/archives/))   
-It can be installed using the MySQL Installer for Windows.
+You can use [MySQL Installer for Windows].
     - Setup Type: Developer Default
     - MySQL Root Password: Any
 2. Connect to the MySQL Server using MySQL Workbench.
