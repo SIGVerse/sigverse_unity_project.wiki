@@ -1,9 +1,3 @@
-```diff
----    Under Construction    Under Construction    Under Construction    Under Construction    ---
----    Under Construction    Under Construction    Under Construction    Under Construction    ---
----    Under Construction    Under Construction    Under Construction    Under Construction    ---
-```
-
 # Overview
 
 A human and a robot log in to the same virtual space. The human can give a cleanup instruction to the robot by pointing.
