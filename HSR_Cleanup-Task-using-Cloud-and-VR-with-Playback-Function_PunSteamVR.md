@@ -15,7 +15,7 @@ Please try [[(HSR)Cleanup Task using Cloud and VR (PUN2 & SteamVR)|HSR_Cleanup-T
 A record/playback button has been added to the upper right of the screen.   
 Motions and messages are recorded in a text file.
 
-![CleanupRec_Overview](./images/CleanupRec_Overview.png)
+![CleanupRec_Overview](./images/CleanupRec_Overview_PunSteamVR.png)
 
 
 # Prerequisites
