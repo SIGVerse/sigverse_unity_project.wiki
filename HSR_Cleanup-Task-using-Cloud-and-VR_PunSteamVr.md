@@ -181,7 +181,7 @@ https://doc.photonengine.com/server/current/applications/loadbalancing/applicati
 
 If you want to run as a human (VR), please follow [here](#human-vr-execution-procedure).  
 If you want to run as a robot (ROS), please follow [here](#robot-ros-execution-procedure).  
-It doesn't matter which one you run first, but if you want to use a local server, please [Launch Photon Server](#launch-photon-server) first.  
+~~It doesn't matter which one you run first, but if you want to use a local server, please [Launch Photon Server](#launch-photon-server) first.~~  
 --> Photon Server is no longer available for free.
 
 ### Note
@@ -197,7 +197,7 @@ To solve this problem, you may need to run the robot side in the Unity editor or
 # Human (VR) Execution procedure
 ## Startup Procedure
 
-**If you want to use a local server, please [Launch Photon Server](#launch-photon-server) first.**  
+~~**If you want to use a local server, please [Launch Photon Server](#launch-photon-server) first.**~~  
 --> Photon Server is no longer available for free.
 
 ### Windows startup procedure
@@ -240,7 +240,7 @@ Windows (The details may differ from the latest version)
 
 ## Startup Procedure
 
-**If you want to use a local server, please [Launch Photon Server](#launch-photon-server) first.**  
+~~**If you want to use a local server, please [Launch Photon Server](#launch-photon-server) first.**~~  
 --> Photon Server is no longer available for free.
 
 Start the Ubuntu side and then the Windows side.
