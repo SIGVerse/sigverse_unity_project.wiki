@@ -14,7 +14,7 @@ It is strongly recommended satisfying the [Unity System Requirements](https://un
 1. Open [Unity Hub download page](https://unity3d.com/get-unity/download).
 1. Click [Download Unity Hub] to download and install the Unity Hub.
 1. Open [Unity download page](https://unity3d.com/get-unity/download/archive).
-1. Click [Unity 2021.x]->[Unity 2021.3.3f1]->[Unity Hub] to install Unity using Unity Hub.   
+1. Click [Unity 2021.x]->[Unity 2021.3.16f1]->[Unity Hub] to install Unity using Unity Hub.   
 (There is no need to add modules on the add module window)
 1. Click the human icon at the top right of Unity Hub and click [Sign in].
 1. Create a Unity account and sign in.
