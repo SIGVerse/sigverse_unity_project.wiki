@@ -18,7 +18,7 @@ This tutorial can be run on a single Windows PC. However, multiple Unity editors
 
 This tutorial uses port number 7777 for network communication.
 * Make sure that anti-virus software does not block communication.
-* The port number used can be changed.
+* The port number can be changed.
 
 
 ## Prerequisites for Human (VR)
