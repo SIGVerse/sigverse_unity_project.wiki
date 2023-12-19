@@ -141,7 +141,7 @@ The cloud environment construction procedure is as follows:
 
 ## 4b. Build Local server environment
 
-~~You can also use [Photon Server](https://doc.photonengine.com/server/current/getting-started/photon-server-in-5min) on a local network instead of the cloud. ~~  
+~~You can also use [Photon Server](https://doc.photonengine.com/server/current/getting-started/photon-server-in-5min) on a local network instead of the cloud.~~  
 --> Photon Server is no longer available for free.
 
 1. Sign in to [Photon official site](https://www.photonengine.com/).
