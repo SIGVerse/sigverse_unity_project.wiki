@@ -15,6 +15,7 @@ Once you have proceeded to the next step until you get to the screen above, you 
 ![Quest3](https://github.com/SIGVerse/sigverse_unity_project/assets/77945130/9acef3f9-a080-4b6d-8ca0-d568a29359a5)
 
 
+
 If the menu is not open, press the Oculus button (Meta button) on the right controller to open it.
 
 
@@ -39,5 +40,4 @@ If the menu is not opened, press the Oculus button (Meta button) on the right co
 
 If the above screen is displayed in VR, press the area marked "QuestLink" to display the QuestLink menu.
 
-![Quest13](https://github.com/SIGVerse/sigverse_unity_project/assets/77945130/06476d71-f5d9-404c-92a9-80b5d876891d)
 When using wired, turn off Use AirLink in the yellow frame and press the part that shows PCs that can be connected to activate it.
