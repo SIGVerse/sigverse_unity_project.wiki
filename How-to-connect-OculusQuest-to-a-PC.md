@@ -9,12 +9,11 @@ Then select a headset.
 
 Select wireless and proceed.
 
-
-
-
-
+![Quest2](https://github.com/SIGVerse/sigverse_unity_project/assets/77945130/d7faa28e-f3e1-4c4d-b0f5-cc53d4ee82b4)
 
 Once you have proceeded to the next step until you get to the screen above, you can configure the settings in the headset.
+![Quest3](https://github.com/SIGVerse/sigverse_unity_project/assets/77945130/9acef3f9-a080-4b6d-8ca0-d568a29359a5)
+
 
 If the menu is not open, press the Oculus button (Meta button) on the right controller to open it.
 
@@ -40,6 +39,5 @@ If the menu is not opened, press the Oculus button (Meta button) on the right co
 
 If the above screen is displayed in VR, press the area marked "QuestLink" to display the QuestLink menu.
 
-When using wireless, turn on Use AirLink in the yellow frame and connect to the same Wifi as the PC, the PCs that can be connected will be displayed, press that part to start.
-
-Translated with DeepL.com (free version)
+![Quest13](https://github.com/SIGVerse/sigverse_unity_project/assets/77945130/06476d71-f5d9-404c-92a9-80b5d876891d)
+When using wired, turn off Use AirLink in the yellow frame and press the part that shows PCs that can be connected to activate it.
