@@ -1,6 +1,8 @@
 How to connect wirelessly
 Launch MetaQuestLink and add a headset.
 
+[![](https://github.com/SIGVerse/sigverse_unity_project/issues/2#issue-2387654123)]
+
 Then select a headset.
 
 
