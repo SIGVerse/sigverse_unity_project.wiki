@@ -5,6 +5,7 @@ Launch MetaQuestLink and add a headset.
 
 Then select a headset.
 
+![Quest1](https://github.com/SIGVerse/sigverse_unity_project/assets/77945130/a404de67-6ef9-488e-aaab-92d95a2f840d)
 
 Select wireless and proceed.
 
