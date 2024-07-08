@@ -5,10 +5,12 @@ Launch the installed application.
 
 Select Create New and choose a gender as the base.
 
+<img src="https://github.com/SIGVerse/sigverse_unity_project/assets/77945130/9880c81e-e511-401c-b6ae-2d4e2b1b200f" width="640ps">
+
 When you get to this screen, feel free to edit the facial parts and body shape.
 In the left column, select the rough parts to edit, and in the right column, fine-tune and change the pattern.
 
-
+<img src="https://github.com/SIGVerse/sigverse_unity_project/assets/77945130/7c7ab774-5885-4ed5-85c8-f98663facca1" width="640ps">
 
 Press the export icon in the upper right corner of this image and select VRM export.
 
