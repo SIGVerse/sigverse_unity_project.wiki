@@ -1,7 +1,7 @@
 
 # System Requirements
 
-The SIGVerse system requires Unity 3D on Windows. The developer team has confirmed the system feasibility based on Windows 10 64 bit version.
+The SIGVerse system requires Unity 3D on Windows. The developer team has confirmed the system feasibility based on Windows 11.
 
 It is strongly recommended satisfying the [Unity System Requirements](https://unity3d.com/unity/system-requirements).
 
@@ -9,6 +9,12 @@ It is strongly recommended satisfying the [Unity System Requirements](https://un
 ![Unity Editor](./images/UnityEditor.png)
 
 # Environment Setup
+## Installation of Git for Windows
+
+1. Open [Git for Windows page](https://gitforwindows.org/).
+1. Click [Download] to download and install the app.
+
+
 ## Installation of Unity 3D
 
 1. Open [Unity Hub download page](https://unity3d.com/get-unity/download).
