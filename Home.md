@@ -37,7 +37,7 @@ Virtual world simulation is achieved using [Unity](https://unity.com/).
 Unity is a game engine with an integrated development environment.   
 Many VR devices can be used in Unity, which helps to reflect the real world human behavior in the virtual world.
 
-Robots in the virtual world are controlled using [ROS (Robot Operating System)](http://wiki.ros.org/).   
+Robots in the virtual world are controlled using [ROS (Robot Operating System)](http://www.ros.org/).   
 ROS is a software platform for robots and can control many real robots.   
 
 A real human (test subject) can log into the virtual world through general VR devices to interact with the virtual robot in the virtual world.   
