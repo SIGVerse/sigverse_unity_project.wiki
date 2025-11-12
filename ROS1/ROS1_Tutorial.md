@@ -6,7 +6,7 @@ The SIGVerse system requires Unity 3D on Windows. The developer team has confirm
 It is strongly recommended satisfying the [Unity System Requirements](https://unity3d.com/unity/system-requirements).
 
 **Unity Editor**  
-![Unity Editor](./images/UnityEditor.png)
+![Unity Editor](./images/ROS1_UnityEditor.png)
 
 # Environment Setup
 ## Installation of Git for Windows
@@ -45,8 +45,8 @@ Please unzip it to a short directory such as "C:\SIGVerse".
 # Tutorials
 ## Tutorials without ROS
 
-Tutorials without ROS are [[here|Tutorial-without-ROS]].
+Tutorials without ROS are [[here|ROS1_Tutorial-without-ROS]].
 
 ## Tutorials using ROS
 
-Tutorials using ROS are [[here|Tutorial-using-ROS]].
+Tutorials using ROS are [[here|ROS1_Tutorial-using-ROS]].
