@@ -6,7 +6,7 @@ The SIGVerse system requires Unity 3D on Windows. The developer team has confirm
 It is strongly recommended satisfying the [Unity System Requirements](https://unity3d.com/unity/system-requirements).
 
 **Unity Editor**  
-![Unity Editor](./images/ROS1_UnityEditor.png)
+![Unity Editor](ROS1/images/ROS1_UnityEditor.png)
 
 # Environment Setup
 ## Installation of Git for Windows
