@@ -3,7 +3,7 @@
 
 The SIGVerse system requires Unity 3D on Windows. The developer team has confirmed the system feasibility based on Windows 11.
 
-It is strongly recommended satisfying the [Unity System Requirements](https://docs.unity3d.com/ja/2021.3/Manual/system-requirements.html).
+It is strongly recommended satisfying the [Unity 2021.3 System Requirements](https://docs.unity3d.com/ja/2021.3/Manual/system-requirements.html).
 
 **Unity Editor**  
 ![Unity Editor](ROS1/images/ROS1_UnityEditor.png)
