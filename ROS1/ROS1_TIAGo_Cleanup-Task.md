@@ -17,7 +17,7 @@ roslaunch sigverse_tiago_teleop_key teleop_key_with_rviz.launch
 
 ### Windows startup procedure
 
-Start the [Assets/SIGVerse/ExampleScenes/TIAGo/TIAGoCleanup(.unity)] scene with reference to [[here|Tutorial-using-ROS#unity-scene-execution]].
+Start the [Assets/SIGVerse/ExampleScenes/TIAGo/TIAGoCleanup(.unity)] scene with reference to [[here|ROS1_Tutorial-using-ROS#unity-scene-execution]].
 
 
 ## Run
@@ -36,10 +36,10 @@ If you want to finish, stop the Unity side and then the ROS side.
 
 
 Ubuntu side (The details may differ from the latest version)
-![TIAGoCleanupUbuntu](./images/TIAGoCleanupUbuntu.png)
+![TIAGoCleanupUbuntu](ROS1/images/ROS1_TIAGoCleanupUbuntu.png)
 
 Windows side (The details may differ from the latest version)
-![TIAGoCleanupWindows](./images/TIAGoCleanupWindows.png)
+![TIAGoCleanupWindows](ROS1/images/ROS1_TIAGoCleanupWindows.png)
 
 ---
 **Reference Video**  
