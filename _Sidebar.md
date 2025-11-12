@@ -1,5 +1,5 @@
 * [[Home]]
-* [[(Old)ROS1 version Tutorial|ROS1_Tutorial]]
+* [[(Old) ROS1 version Tutorial|ROS1_Tutorial]]
 * [[Tutorial]]
   * [[Tutorial without ROS|Tutorial-without-ROS]]
     * [[Control of Human Avatar by Keyboard|Control-of-Human-Avatar-by-Keyboard]]
