@@ -18,7 +18,7 @@ roslaunch sigverse_hsr_teleop_key teleop_key_with_rviz.launch
 
 ### Windows startup procedure
 
-Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanup(.unity)] scene with reference to [[here|Tutorial-using-ROS#unity-scene-execution]].
+Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanup(.unity)] scene with reference to [[here|ROS1_Tutorial-using-ROS#unity-scene-execution]].
 
 
 ## Run
@@ -38,10 +38,10 @@ If you want to finish, stop the Unity side and then the ROS side.
 
 
 Ubuntu side (The details may differ from the latest version)
-![HSRCleanupUbuntu](./images/HSRCleanupUbuntu.png)
+![HSRCleanupUbuntu](ROS1/images/ROS1_HSRCleanupUbuntu.png)
 
 Windows side (The details may differ from the latest version)
-![HSRCleanupWindows](./images/HSRCleanupWindows.png)
+![HSRCleanupWindows](ROS1/images/ROS1_HSRCleanupWindows.png)
 
 ---
 **Reference Video**  

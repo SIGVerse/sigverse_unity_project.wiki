@@ -9,7 +9,7 @@ Humans and robots (ROS) are connected via the Internet and can communicate in th
 
 This tutorial can be run on a single Windows PC. However, multiple Unity editors cannot be started, so the application must be built.
 
-![CleanupUsingCloudAndVR_Overview](./images/CleanupUsingCloudAndVR_Overview.png)
+![CleanupUsingCloudAndVR_Overview](ROS1/images/ROS1_CleanupUsingCloudAndVR_Overview.png)
 
 
 # Prerequisites
@@ -35,7 +35,7 @@ Please install [Oculus Software](https://www.meta.com/quest/setup/) to use Meta 
 ## Prerequisites for Robot (ROS)
 
 - Windows environment and Ubuntu environment   
-See [[here|Tutorial-using-ROS#system-requirements]] for details.
+See [[here|ROS1_Tutorial-using-ROS#system-requirements]] for details.
 
 
 # Environment Construction
@@ -47,7 +47,7 @@ Configure the settings in the Unity Transport script attached to the NetworkMana
 Set the IP address of the server to [Address]. Set 127.0.0.1 if checking on a local PC.  
 The default port number is 7777.
 
-![UnityTransportSettings](./images/UnityTransportSettings.png)
+![UnityTransportSettings](ROS1/images/ROS1_UnityTransportSettings.png)
 
 # Execution Procedure
 
@@ -57,7 +57,7 @@ If you want to run as a robot (ROS), please follow [here](#robot-ros-execution-p
 However, the host must log in first. The host is a client that includes server functions.  
 The host can be switched on the login window.
 
-![HSRCleanupVRHostSetting](./images/HSRCleanupVRHostSetting.png)
+![HSRCleanupVRHostSetting](ROS1/images/ROS1_HSRCleanupVRHostSetting.png)
 
 # Human (VR) Execution procedure
 ## Startup Procedure
@@ -68,7 +68,7 @@ The host can be switched on the login window.
 1. If the robot is not logged in, wait for the robot to log in.
 
 Windows (Login Screen)
-![HSRCleanupVRLogin](./images/HSRCleanupVRLoginWindow.png)
+![HSRCleanupVRLogin](ROS1/images/ROS1_HSRCleanupVRLoginWindow.png)
 
 ## Run
 
@@ -90,7 +90,7 @@ The operation of the VR controller is as follows.
 - When the left stick is pressed, the message "Bad!" is sent to the robot.
 
 Windows (Details differ from the latest version)
-![HSRCleanupVRHuman](./images/HSRCleanupVRHuman.png)
+![HSRCleanupVRHuman](ROS1/images/ROS1_HSRCleanupVRHuman.png)
 
 **Reference Video** (Details differ from the latest version)  
 [![Movie](https://img.youtube.com/vi/XhcOVdM-6OI/0.jpg)](https://www.youtube.com/watch?v=XhcOVdM-6OI)
@@ -116,12 +116,12 @@ roslaunch sigverse_hsr_teleop_key teleop_key_with_rviz.launch
 
 ### Windows startup procedure
 
-1. Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVR(.unity)] scene with reference to [[here|Tutorial-using-ROS#unity-scene-execution]].
+1. Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVR(.unity)] scene with reference to [[here|ROS1_Tutorial-using-ROS#unity-scene-execution]].
 1. Click the [Robot] button to log in as a robot.
 1. If a human is not logged in, wait for the human to log in.
 
 Windows (Login Screen)
-![HSRCleanupVRLogin](./images/HSRCleanupVRLoginWindow.png)
+![HSRCleanupVRLogin](ROS1/images/ROS1_HSRCleanupVRLoginWindow.png)
 
 
 ## Run
@@ -135,10 +135,10 @@ Operate the robot and grasp one of the objects on the desk, then bring it to the
 If you want to finish, stop the Unity side and then the ROS side.
 
 Ubuntu side (Details differ from the latest version)
-![HSRCleanupVRRobotUbuntu](./images/HSRCleanupVRRobotUbuntu.png)
+![HSRCleanupVRRobotUbuntu](ROS1/images/ROS1_HSRCleanupVRRobotUbuntu.png)
 
 Windows side (Logged in) (Details differ from the latest version)
-![HSRCleanupVRRobotWindows](./images/HSRCleanupVRRobotWindows.png)
+![HSRCleanupVRRobotWindows](ROS1/images/ROS1_HSRCleanupVRRobotWindows.png)
 
 ---
 **Reference Video** (Details differ from the latest version)  
