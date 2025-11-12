@@ -64,7 +64,7 @@ roslaunch sigverse_turtlebot3_open_manipulator grasping_auto.launch
 ```
 ### Windows side startup procedure
 
-Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/OpenManipulator(.unity)] scene with reference to [[here|Tutorial-using-ROS#unity-scene-execution]].
+Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/OpenManipulator(.unity)] scene with reference to [[here|ROS1_Tutorial-using-ROS#unity-scene-execution]].
 
 
 ## Run
@@ -79,13 +79,13 @@ If you want to finish, stop the Unity side and then the ROS side.
 
 
 Ubuntu side (The details may differ from the latest version)
-![TurtleBot3GraspAutoUbuntu](./images/TurtleBot3GraspAutoUbuntu.png)
+![TurtleBot3GraspAutoUbuntu](ROS1/images/ROS1_TurtleBot3GraspAutoUbuntu.png)
 
 Windows side (The details may differ from the latest version)
-![TurtleBot3GraspAutoWindows](./images/TurtleBot3GraspAutoWindows.png)
+![TurtleBot3GraspAutoWindows](ROS1/images/ROS1_TurtleBot3GraspAutoWindows.png)
 
 Windows side (grasped "clock") (The details may differ from the latest version)
-![TurtleBot3GraspAutoWindowsGrasping](./images/TurtleBot3GraspAutoWindowsGrasping.png)
+![TurtleBot3GraspAutoWindowsGrasping](ROS1/images/ROS1_TurtleBot3GraspAutoWindowsGrasping.png)
 
 ---
 **Reference Video**  

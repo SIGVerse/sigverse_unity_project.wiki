@@ -15,7 +15,7 @@ roslaunch sigverse_turtlebot3_open_manipulator recognize_pointed_direction.launc
 
 ### Windows side startup procedure
 
-Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/Pointing(.unity)] scene with reference to [[here|Tutorial-using-ROS#unity-scene-execution]].
+Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/Pointing(.unity)] scene with reference to [[here|ROS1_Tutorial-using-ROS#unity-scene-execution]].
 
 
 ## Run
@@ -26,10 +26,10 @@ Then press the Space key and TurtleBot3 will rotate the Manipulator in the direc
 If you want to finish, stop the Unity side and then the ROS side.
 
 Ubuntu side (The details may differ from the latest version)
-![TurtleBot3PointingUbuntu](./images/TurtleBot3PointingUbuntu.png)
+![TurtleBot3PointingUbuntu](ROS1/images/ROS1_TurtleBot3PointingUbuntu.png)
 
 Windows side (The details may differ from the latest version)
-![TurtleBot3PointingWindows](./images/TurtleBot3PointingWindows.png)
+![TurtleBot3PointingWindows](ROS1/images/ROS1_TurtleBot3PointingWindows.png)
 
 ---
 **Reference Video**  
