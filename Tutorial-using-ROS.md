@@ -12,7 +12,7 @@ The requirements for Windows can be found at [[here|Tutorial#System Requirements
 
 The ROS requirement is that the OS is **Ubuntu 22.04** and ROS 2 distribution is **Humble Hawksbill**.
 
-![RobotOperationUsingROS](ROS2/images/RobotOperationUsingROS.png)
+![RobotOperationUsingROS](./images/RobotOperationUsingROS.png)
 
 
 # Build Windows Environment
@@ -75,12 +75,17 @@ echo "source ~/ros2_ws/install/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
 
-### Install ROSBridge_suite
+### Install rosbridge suite
 Start the terminal and execute the following command.
 ```sh
 sudo apt install -y ros-humble-rosbridge-suite
 ```
 
+### Install slam toolbox
+Start the terminal and execute the following command.
+```sh
+sudo apt install -y ros-humble-slam-toolbox
+```
 
 ### Install Mongo C driver
 In the terminal, execute the following command:
@@ -131,7 +136,7 @@ hostname -I
 4. Enter the IP address of Ubuntu side in [Config file Settings]-[Rosbridge IP].   
 (You can also change [Rosbridge Port] and [SIGVerse Bridge Port] in the same way.)
 
-![SIGVerseSettings](ROS2/images/SIGVerseSettings.png)
+![SIGVerseSettings](./images/SIGVerseSettings.png)
 
 The Unity scene is executed as follows:
 1. Double-click [Assets/SIGVerse/ExampleScenes/xxxxx/yyyyy(.unity)] on the [Project] tab to open the target scene.

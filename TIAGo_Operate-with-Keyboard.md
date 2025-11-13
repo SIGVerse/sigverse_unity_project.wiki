@@ -27,10 +27,10 @@ You can control TIAGo by keyboard operation on the teleop_key.launch terminal.
 If you want to finish, stop the Unity side and then the ROS side.
 
 Ubuntu side (teleop_key_with_rviz.launch) (The details may differ from the latest version)
-![TIAGoTeleopKeyUbuntu](ROS2/images/TIAGoTeleopKeyUbuntu.png)
+![TIAGoTeleopKeyUbuntu](./images/TIAGoTeleopKeyUbuntu.png)
 
 Windows side (The details may differ from the latest version)
-![TIAGoTeleopKeyWindows](ROS2/images/TIAGoTeleopKeyWindows.png)
+![TIAGoTeleopKeyWindows](./images/TIAGoTeleopKeyWindows.png)
 
 ---
 **Reference Video**  

@@ -6,7 +6,7 @@ Please try [[(HSR)Cleanup Task using Cloud and VR|HSR_Cleanup-Task-using-Cloud-a
 A record/playback button has been added to the upper right of the screen.   
 Motions and messages are recorded in a text file.
 
-![CleanupRec_Overview](ROS2/images/CleanupRec_Overview.png)
+![CleanupRec_Overview](./images/CleanupRec_Overview.png)
 
 ```diff
 ---  Image details may differ from the latest version.  ---
@@ -30,12 +30,12 @@ Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVRwithMotionRecorder(.uni
       roslaunch sigverse_hsr_teleop_key teleop_key.launch
       ```
 1. Press the start recording button to start recording.  
-![CleanupRec_RecStart](ROS2/images/CleanupRec_RecStart.png)
+![CleanupRec_RecStart](./images/CleanupRec_RecStart.png)
 1. Operate a human avatar and robot avatar.
 1. Press the stop recording button.  
-![CleanupRec_RecStop](ROS2/images/CleanupRec_RecStop.png)
+![CleanupRec_RecStop](./images/CleanupRec_RecStop.png)
 1. Under the MotionData folder, you can check the data file in Motions_yyyyMMdd_HHmmss.dat format.  
-![CleanupRec_DataFolder](ROS2/images/CleanupRec_DataFolder.png)
+![CleanupRec_DataFolder](./images/CleanupRec_DataFolder.png)
 1. Stop the application.   
     **You can continue to enter the playback mode without exiting, but basically you need to reboot.**
 
@@ -46,15 +46,15 @@ Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVRwithMotionRecorder(.uni
 ## Playback Procedure
 
 1. Press the play mode start button on the login screen of the application.  
-![CleanupRec_PlaybackStart](ROS2/images/CleanupRec_PlaybackStart.png)
+![CleanupRec_PlaybackStart](./images/CleanupRec_PlaybackStart.png)
 1. Click YES on the confirmation panel.  
-![CleanupRec_PlaybackYes](ROS2/images/CleanupRec_PlaybackYes.png)
+![CleanupRec_PlaybackYes](./images/CleanupRec_PlaybackYes.png)
 1. Press the Read File button on the playback panel and then select the recorded data file.  
-![CleanupRec_PlayReadFile](ROS2/images/CleanupRec_PlayReadFile.png)
+![CleanupRec_PlayReadFile](./images/CleanupRec_PlayReadFile.png)
 1. Press the start playback button to play the recorded motions.  
-![CleanupRec_PlayStart](ROS2/images/CleanupRec_PlayStart.png)
+![CleanupRec_PlayStart](./images/CleanupRec_PlayStart.png)
 1. Press the stop playback button to stop the playing.  
-![CleanupRec_PlayStop](ROS2/images/CleanupRec_PlayStop.png)
+![CleanupRec_PlayStop](./images/CleanupRec_PlayStop.png)
 
 **Reference Video**  
 [![Movie](https://img.youtube.com/vi/NMkl8-jXq-o/0.jpg)](https://www.youtube.com/watch?v=NMkl8-jXq-o)
