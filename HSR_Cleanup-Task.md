@@ -8,12 +8,12 @@ Start the Ubuntu side and then the Windows side.
 
 Open a new terminal and run the following command:
 ```sh
-roslaunch sigverse_hsr_teleop_key teleop_key.launch
+ros2 launch sigverse_hsr_teleop_key teleop_key_launch.xml
 ```
 
 To start rviz, execute the following command.
 ```sh
-roslaunch sigverse_hsr_teleop_key teleop_key_with_rviz.launch
+ros2 launch sigverse_hsr_teleop_key teleop_key_rviz_launch.xml
 ```
 
 ### Windows startup procedure

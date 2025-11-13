@@ -14,12 +14,12 @@ Start the Ubuntu side and then the Windows side.
 
 Open a new terminal and run the following command:
 ```sh
-roslaunch sigverse_turtlebot3_laser_distance_sensor slam.launch
+ros2 launch sigverse_turtlebot3 slam_launch.xml
 ```
 
 ### Windows side startup procedure
 
-Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/LaserDistanceSensor(.unity)] scene with reference to [[here|ROS1_Tutorial-using-ROS#unity-scene-execution]].
+Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/LaserDistanceSensor(.unity)] scene with reference to [[here|Tutorial-using-ROS#unity-scene-execution]].
 
 
 ## Run
