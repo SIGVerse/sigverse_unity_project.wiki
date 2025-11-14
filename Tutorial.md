@@ -21,7 +21,8 @@ It is strongly recommended satisfying the [Unity 6.0 System Requirements](https:
 1. Click [Download Unity Hub] to download and install the Unity Hub.
 1. Launch Unity Hub, create an account, and sign in.
 1. Open [Unity download page](https://unity3d.com/get-unity/download/archive).
-1. Click [Unity 6]->[LTS]->[INSTALL] for 6000.0.62f1->[Unity Hub] to install Unity using Unity Hub.   
+1. Select [Unity 6] and [LTS].
+1. Click [INSTALL] button for version 6000.0.62f1 and install Unity using Unity Hub.   
 (There is no need to add modules on the add module window)
 
 
