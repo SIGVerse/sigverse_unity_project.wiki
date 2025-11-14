@@ -2,39 +2,10 @@
 
 In this example, TurtleBot3 recognizes the pointing direction of the human avatar and rotates the Manipulator in that direction.
 
-## Prerequisites
+Human detection is performed using yolo_ros(YOLO).  
 
-If you have already completed the following steps, this section can be skipped.
-
-### Install yolo_ros
-Please follow the [official installation instructions](https://github.com/mgonzs13/yolo_ros) as the primary reference.  
-For reference, the verified steps are shown below.
-
-```sh
-cd ~/ros2_ws/src
-git clone https://github.com/mgonzs13/yolo_ros.git
-sudo apt install python3-pip
-pip3 install -r yolo_ros/requirements.txt
-cd ~/ros2_ws
-sudo rosdep init
-sudo rosdep update
-rosdep update
-rosdep install --from-paths src/yolo_ros --ignore-src -r -y
-colcon build --symlink-install
-source ~/ros2_ws/install/setup.bash
-```
-
-### Download YOLO11 models
-Please refer to the following URL for details about YOLO11.  
-- https://docs.ultralytics.com/models/yolo11/
-- https://docs.ultralytics.com/tasks/pose/
-
-```sh
-mkdir ~/yolo_weights
-cd ~/yolo_weights
-wget https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo11n.pt
-wget https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo11n-pose.pt
-```
+## Prerequisite
+Please refer [[here|Build-All-Packages]] to install and build required packages.  
 
 ## Startup Procedure
 
@@ -49,7 +20,7 @@ ros2 launch sigverse_turtlebot3 recognize_pointed_direction_launch.xml
 
 ### Windows side startup procedure
 
-Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/Pointing(.unity)] scene with reference to [[here|Tutorial-using-ROS#unity-scene-execution]].
+Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/Pointing(.unity)] scene with reference to [[this page|Tutorial-using-ROS#unity-scene-execution]].
 
 
 ## Run

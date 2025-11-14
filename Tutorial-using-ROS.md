@@ -8,7 +8,7 @@ This section describes examples using ROS 2.
 If you want to use ROS 2, prepare an Ubuntu environment and install ROS 2 there.   
 ROS communicates with Unity on Windows.   
 
-The requirements for Windows can be found at [[here|Tutorial#System Requirements]].
+The requirements for Windows can be found [[here|Tutorial#System Requirements]].
 
 The ROS requirement is that the OS is **Ubuntu 22.04** and ROS 2 distribution is **Humble Hawksbill**.
 
@@ -17,7 +17,7 @@ The ROS requirement is that the OS is **Ubuntu 22.04** and ROS 2 distribution is
 
 # Build Windows Environment
 
-Please refer to [[here|Tutorial#System Requirements]] to build the Windows environment.  
+Please refer [[here|Tutorial#System Requirements]] to build the Windows environment.  
 After that, please build the following environment.
 
 # Build Ubuntu Environment
@@ -52,6 +52,7 @@ https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutori
 
 
 ## ~~Installation of required libraries (using shell scripts)~~
+!! Underconstruction !!  
 ~~The following is a procedure for batch installation of libraries using a shell script.   
 If this procedure is performed, the subsequent manual installation steps are not necessary.   
 We have confirmed the operation with the standard installation of ROS Noetic.   
@@ -75,16 +76,16 @@ echo "source ~/ros2_ws/install/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
 
-### Install rosbridge suite
+### Install ROS2 packages
 Start the terminal and execute the following command.
 ```sh
-sudo apt install -y ros-humble-rosbridge-suite
-```
-
-### Install slam toolbox
-Start the terminal and execute the following command.
-```sh
-sudo apt install -y ros-humble-slam-toolbox
+sudo apt install -y ros-$ROS_DISTRO-rosbridge-suite
+sudo apt install -y ros-$ROS_DISTRO-slam-toolbox
+sudo apt install -y ros-$ROS_DISTRO-xacro
+sudo apt install -y ros-$ROS_DISTRO-octomap
+sudo apt install -y ros-$ROS_DISTRO-hardware-interface
+sudo apt install -y ros-$ROS_DISTRO-ros2-control ros-$ROS_DISTRO-ros2-controllers ros-$ROS_DISTRO-controller-manager
+sudo apt install -y ros-$ROS_DISTRO-moveit ros-$ROS_DISTRO-moveit-ros-perception ros-$ROS_DISTRO-moveit-ros-occupancy-map-monitor
 ```
 
 ### Install Mongo C driver
@@ -112,14 +113,25 @@ sudo cmake --install .
 sudo ldconfig
 ```
 
-### sigverse_ros_bridge settings
+### Clone sigverse_ros_bridge
 In the terminal, execute the following command:
 ```sh
 cd ~/ros2_ws/src
 git clone https://github.com/SIGVerse/sigverse_ros_package.git
-cd ..
-colcon build --symlink-install
 ```
+
+### ROS2 Build – Core Packages
+
+The TurtleBot3 tutorials are skipped because this project uses YOLO and MoveIt.  
+If you want to run the TurtleBot3 tutorials, please follow the steps in ROS2 Build – All Packages.
+
+```sh
+cd ~/ros2_ws
+colcon build --symlink-install --packages-skip sigverse_turtlebot3
+```
+
+### ROS2 Build – All Packages
+Please refer [[here|Build-All-Packages]] to build all packages.  
 
 # Execute Example Scenes with ROS
 ## Unity Scene Execution

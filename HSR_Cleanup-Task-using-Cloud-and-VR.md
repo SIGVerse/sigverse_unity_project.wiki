@@ -63,7 +63,7 @@ The host can be switched on the login window.
 ## Startup Procedure
 
 1. Launch the VR software(e.g. Oculus software).
-1. Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVR(.unity)] scene with reference to [[here|Tutorial-using-ROS#unity-scene-execution]].
+1. Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVR(.unity)] scene with reference to [[this page|Tutorial-using-ROS#unity-scene-execution]].
 1. Click the [Human] button to log in as a human.
 1. If the robot is not logged in, wait for the robot to log in.
 
@@ -116,7 +116,7 @@ ros2 launch sigverse_hsr_teleop_key teleop_key_rviz_launch.xml
 
 ### Windows startup procedure
 
-1. Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVR(.unity)] scene with reference to [[here|Tutorial-using-ROS#unity-scene-execution]].
+1. Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVR(.unity)] scene with reference to [[this page|Tutorial-using-ROS#unity-scene-execution]].
 1. Click the [Robot] button to log in as a robot.
 1. If a human is not logged in, wait for the human to log in.
 

@@ -2,7 +2,7 @@
 
 This example performs SLAM using a Laser Distance Sensor.
 
-For the specifications of Laser Distance Sensor, please refer to [here](http://emanual.robotis.com/docs/en/platform/turtlebot3/appendix_lds_01/#appendix-lds01).   
+For the specifications of Laser Distance Sensor, please refer [here](http://emanual.robotis.com/docs/en/platform/turtlebot3/appendix_lds_01/#appendix-lds01).   
 See [here](http://wiki.ros.org/gmapping) for an explanation of Gmapping.
 
 
@@ -19,7 +19,7 @@ ros2 launch sigverse_turtlebot3 slam_launch.xml
 
 ### Windows side startup procedure
 
-Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/LaserDistanceSensor(.unity)] scene with reference to [[here|Tutorial-using-ROS#unity-scene-execution]].
+Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/LaserDistanceSensor(.unity)] scene with reference to [[this page|Tutorial-using-ROS#unity-scene-execution]].
 
 
 ## Run

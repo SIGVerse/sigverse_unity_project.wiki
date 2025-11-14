@@ -17,7 +17,7 @@ ros2 launch sigverse_tiago_teleop_key teleop_key_rviz_launch.xml
 
 ### Windows startup procedure
 
-Start the [Assets/SIGVerse/ExampleScenes/TIAGo/TIAGoCleanup(.unity)] scene with reference to [[here|Tutorial-using-ROS#unity-scene-execution]].
+Start the [Assets/SIGVerse/ExampleScenes/TIAGo/TIAGoCleanup(.unity)] scene with reference to [[this page|Tutorial-using-ROS#unity-scene-execution]].
 
 
 ## Run

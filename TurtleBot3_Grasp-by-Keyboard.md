@@ -2,8 +2,8 @@
 
 TurtleBot3 has OpenManipulator.
 
-Please refer to [here](http://emanual.robotis.com/docs/en/platform/turtlebot3/manipulation/#manipulation) for the specifications of Open Manipulator.   
-Please refer to [here](https://www.stereolabs.com/zed-mini/) for camera specifications.
+Please refer [here](http://emanual.robotis.com/docs/en/platform/turtlebot3/manipulation/#manipulation) for the specifications of Open Manipulator.   
+Please refer [here](https://www.stereolabs.com/zed-mini/) for camera specifications.
 
 ## Startup Procedure
 
@@ -18,7 +18,7 @@ ros2 launch sigverse_turtlebot3 teleop_key_launch.xml
 
 ### Windows side startup procedure
 
-Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/OpenManipulator(.unity)] scene with reference to [[here|Tutorial-using-ROS#unity-scene-execution]].
+Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/OpenManipulator(.unity)] scene with reference to [[this page|Tutorial-using-ROS#unity-scene-execution]].
 
 
 ## Run
