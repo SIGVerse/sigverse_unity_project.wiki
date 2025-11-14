@@ -1,0 +1,1 @@
+If the MD file is not placed in the root directory, image previews will not display when edited in a local environment.
