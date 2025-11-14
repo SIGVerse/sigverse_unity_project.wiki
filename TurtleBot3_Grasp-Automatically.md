@@ -1,4 +1,4 @@
-# Grasping with TurtleBot3 automatically
+# Grasping Automatically with MoveIt
 
 This example is a simple example that automatically grasps an object.
 
@@ -14,9 +14,7 @@ The outline of the operation is as follows.
 
 
 ## Prerequisite
-
-### YOLO_ROS Setup
-Please set up the yolo_ros environment following the instructions [[here|yolo_ros-setup]].
+Please refer [[here|Build-All-Packages]] to install and build required packages.  
 
 ## Startup Procedure
 

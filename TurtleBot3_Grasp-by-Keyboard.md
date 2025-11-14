@@ -1,4 +1,4 @@
-# Grasping with TurtleBot3 by keyboard
+# Grasping by keyboard
 
 TurtleBot3 has OpenManipulator.
 
