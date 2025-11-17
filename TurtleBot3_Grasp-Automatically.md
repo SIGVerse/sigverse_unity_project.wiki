@@ -42,16 +42,16 @@ You can control TurtleBot3 by keyboard operation on the grasping_auto terminal.
 If you want to finish, stop the Unity side and then the ROS side.
 
 
-Ubuntu side (It might differ from the latest version) 
+Ubuntu side &emsp;(It might differ from the latest version) 
 ![TurtleBot3GraspAutoUbuntu](./images/TurtleBot3GraspAutoUbuntu.png)
 
-Windows side (It might differ from the latest version) 
+Windows side &emsp;(It might differ from the latest version) 
 ![TurtleBot3GraspAutoWindows](./images/TurtleBot3GraspAutoWindows.png)
 
-Windows side (grasped "clock") (It might differ from the latest version) 
+Windows side (grasped "clock") &emsp;(It might differ from the latest version) 
 ![TurtleBot3GraspAutoWindowsGrasping](./images/TurtleBot3GraspAutoWindowsGrasping.png)
 
 ---
-**Reference Video** (It might differ from the latest version)  
+**Reference Video** &emsp;(It might differ from the latest version)  
 (Image recognition is slow because no GPU is used.)  
 [![Movie](https://img.youtube.com/vi/eZgu1bO7KMM/0.jpg)](https://www.youtube.com/watch?v=eZgu1bO7KMM)

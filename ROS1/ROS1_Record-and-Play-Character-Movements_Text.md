@@ -20,7 +20,7 @@ Execute the example scene according to the following steps.
 (Click [Baby icon] to show/hide the panel.)
 1. Click the [Stop] button to stop recording to a text file.
 
-Screenshot of the example scene. (It might differ from the latest version)
+Screenshot of the example scene. &emsp;(It might differ from the latest version)
 ![PlaybackTextRecording](ROS1/images/ROS1_PlaybackTextRecording.png)
 
 ## Playback from the text file
@@ -31,7 +31,7 @@ Screenshot of the example scene. (It might differ from the latest version)
 (Click [Baby icon] to show/hide the panel.)
 1. When the [Stop] button is pressed or the recording time elapses, playback ends.
 
-Screenshot of the example scene. (It might differ from the latest version)
+Screenshot of the example scene. &emsp;(It might differ from the latest version)
 ![PlaybackTextRecording](ROS1/images/ROS1_PlaybackTextPlaying.png)
 
 ---

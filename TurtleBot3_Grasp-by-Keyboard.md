@@ -31,12 +31,12 @@ You can control TurtleBot3 by keyboard operation on the grasping_teleop_key.laun
 If you want to finish, stop the Unity side and then the ROS side.
 
 
-Ubuntu side (It might differ from the latest version) 
+Ubuntu side &emsp;(It might differ from the latest version) 
 ![TurtleBot3GraspTeleopUbuntu](./images/TurtleBot3GraspTeleopUbuntu.png)
 
-Windows side (It might differ from the latest version) 
+Windows side &emsp;(It might differ from the latest version) 
 ![TurtleBot3GraspTeleopWindows](./images/TurtleBot3GraspTeleopWindows.png)
 
 ---
-**Reference Video** (It might differ from the latest version)  
+**Reference Video** &emsp;(It might differ from the latest version)  
 [![Movie](https://img.youtube.com/vi/D2m6CGQXjwI/0.jpg)](https://www.youtube.com/watch?v=D2m6CGQXjwI)

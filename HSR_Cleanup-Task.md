@@ -37,12 +37,12 @@ If the cleanup task is successful, "Task Finished" is displayed.
 If you want to finish, stop the Unity side and then the ROS side.
 
 
-Ubuntu side (teleop_key_rviz.launch) (It might differ from the latest version) 
+Ubuntu side (teleop_key_rviz.launch) &emsp;(It might differ from the latest version) 
 ![HSRCleanupUbuntu](./images/HSRCleanupUbuntu.png)
 
-Windows side (It might differ from the latest version) 
+Windows side &emsp;(It might differ from the latest version) 
 ![HSRCleanupWindows](./images/HSRCleanupWindows.png)
 
 ---
-**Reference Video** (It might differ from the latest version)  
+**Reference Video** &emsp;(It might differ from the latest version)  
 [![Movie](https://img.youtube.com/vi/XCnT7523mFo/0.jpg)](https://www.youtube.com/watch?v=XCnT7523mFo)
