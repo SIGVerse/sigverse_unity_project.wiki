@@ -89,10 +89,10 @@ The operation of the VR controller is as follows.
 - When the right stick is pressed, the message "Good!" is sent to the robot.
 - When the left stick is pressed, the message "Bad!" is sent to the robot.
 
-Windows (Details differ from the latest version)
+Windows (It might differ from the latest version) 
 ![HSRCleanupVRHuman](./images/HSRCleanupVRHuman.png)
 
-**Reference Video** (Details differ from the latest version)  
+**Reference Video** (It might differ from the latest version)   
 [![Movie](https://img.youtube.com/vi/XhcOVdM-6OI/0.jpg)](https://www.youtube.com/watch?v=XhcOVdM-6OI)
 
 
@@ -134,12 +134,12 @@ Operate the robot and grasp one of the objects on the desk, then bring it to the
 
 If you want to finish, stop the Unity side and then the ROS side.
 
-Ubuntu side (Details differ from the latest version)
+Ubuntu side (It might differ from the latest version) 
 ![HSRCleanupVRRobotUbuntu](./images/HSRCleanupVRRobotUbuntu.png)
 
-Windows side (Logged in) (Details differ from the latest version)
+Windows side (Logged in) (It might differ from the latest version) 
 ![HSRCleanupVRRobotWindows](./images/HSRCleanupVRRobotWindows.png)
 
 ---
-**Reference Video** (Details differ from the latest version)  
+**Reference Video** (It might differ from the latest version)   
 [![Movie](https://img.youtube.com/vi/QE4zfDnHjn8/0.jpg)](https://www.youtube.com/watch?v=QE4zfDnHjn8)

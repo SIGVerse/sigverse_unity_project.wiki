@@ -66,7 +66,7 @@ Follow the steps below to run the Unity example scene.
 (Click [Baby icon] to show/hide the panel.)
 1. Click the [Stop] button to stop recording to MySQL.
 
-Unity (The details may differ from the latest version)
+Unity (It might differ from the latest version) 
 ![PlaybackDatabaseRecording](./images/PlaybackDatabaseRecording.png)
 
 ## Playback from MySQL
@@ -77,10 +77,10 @@ Unity (The details may differ from the latest version)
 (Click [Baby icon] to show/hide the panel.)
 1. When the [Stop] button is pressed or the recording time elapses, playback ends.
 
-Unity (The details may differ from the latest version)
+Unity (It might differ from the latest version) 
 ![PlaybackDatabasePlaying](./images/PlaybackDatabasePlaying.png)
 
 ---
 
-**Reference Video**  
+**Reference Video** (It might differ from the latest version)  
 [![Movie](https://img.youtube.com/vi/TO4rDd6j3qE/0.jpg)](https://www.youtube.com/watch?v=TO4rDd6j3qE)

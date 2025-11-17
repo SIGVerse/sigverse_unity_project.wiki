@@ -39,7 +39,7 @@ Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVRwithMotionRecorder(.uni
 1. Stop the application.   
     **You can continue to enter the playback mode without exiting, but basically you need to reboot.**
 
-**Reference Video**  
+**Reference Video** (It might differ from the latest version)  
 [![Movie](https://img.youtube.com/vi/8g09wngT2_g/0.jpg)](https://www.youtube.com/watch?v=8g09wngT2_g)
 
 
@@ -56,7 +56,7 @@ Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVRwithMotionRecorder(.uni
 1. Press the stop playback button to stop the playing.  
 ![CleanupRec_PlayStop](./images/CleanupRec_PlayStop.png)
 
-**Reference Video**  
+**Reference Video** (It might differ from the latest version)   
 [![Movie](https://img.youtube.com/vi/NMkl8-jXq-o/0.jpg)](https://www.youtube.com/watch?v=NMkl8-jXq-o)
 
 # Note

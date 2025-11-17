@@ -34,13 +34,13 @@ If you move TurtleBot3, you can see that the map is creating on RViz.
 If you want to finish, stop the Unity side and then the ROS side.
 
 
-Ubuntu side (The details may differ from the latest version)
+Ubuntu side (It might differ from the latest version) 
 ![TurtleBot3SlamUbuntu](./images/TurtleBot3SlamUbuntu.png)
 
-Windows side (The details may differ from the latest version)
+Windows side (It might differ from the latest version) 
 ![TurtleBot3SlamWindows](./images/TurtleBot3SlamWindows.png)
 
 
 ---
-**Reference Video**  
+**Reference Video** (It might differ from the latest version)  
 [![Movie](https://img.youtube.com/vi/RmfAUb1ytM4/0.jpg)](https://www.youtube.com/watch?v=RmfAUb1ytM4)
