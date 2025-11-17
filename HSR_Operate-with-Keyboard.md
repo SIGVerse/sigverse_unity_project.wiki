@@ -32,7 +32,7 @@ You can control HSR by keyboard operation on the teleop_key.launch terminal.
 If you want to finish, stop the Unity side and then the ROS side.
 
 
-Ubuntu side (teleop_key_with_rviz.launch) (The details may differ from the latest version)
+Ubuntu side (teleop_key_rviz.launch) (The details may differ from the latest version)
 ![HSRTeleopKeyUbuntu](./images/HSRTeleopKeyUbuntu.png)
 
 Windows side (The details may differ from the latest version)
