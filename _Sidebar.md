@@ -15,4 +15,3 @@
     * [[(HSR) Cleanup Task using Cloud and VR|HSR_Cleanup-Task-using-Cloud-and-VR]] #Cloud, VR
     * [[(HSR) Cleanup Task using Cloud and VR with Playback Function|HSR_Cleanup-Task-using-Cloud-and-VR-with-Playback-Function]] #Cloud, VR
     * [[(TIAGo) Operate with Keyboard|TIAGo_Operate-with-Keyboard]]
-    * [[(TIAGo) Cleanup Task|TIAGo_Cleanup-Task]]
