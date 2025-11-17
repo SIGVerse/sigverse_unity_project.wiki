@@ -20,5 +20,5 @@ The following screen will be displyed at the operation.
 
 ---
 
-**Reference Video**  
+**Reference Video ** (It might differ from the latest version)   
 [![Movie](https://img.youtube.com/vi/yKTyewBoSTc/0.jpg)](https://www.youtube.com/watch?v=yKTyewBoSTc)
