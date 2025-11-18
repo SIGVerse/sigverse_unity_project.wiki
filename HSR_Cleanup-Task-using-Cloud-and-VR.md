@@ -137,7 +137,7 @@ If you want to finish, stop the Unity side and then the ROS side.
 Ubuntu side &emsp;(It might differ from the latest version) 
 ![HSRCleanupVRRobotUbuntu](./images/HSRCleanupVRRobotUbuntu.png)
 
-Windows side (Logged in) &emsp;(It might differ from the latest version) 
+Windows side &emsp;(It might differ from the latest version) 
 ![HSRCleanupVRRobotWindows](./images/HSRCleanupVRRobotWindows.png)
 
 ---
