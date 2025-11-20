@@ -45,4 +45,5 @@ git sparse-checkout set turtlebot3_manipulation_description
 ```sh
 cd ~/ros2_ws
 colcon build --symlink-install
+source ~/ros2_ws/install/setup.bash
 ```
