@@ -21,7 +21,7 @@ sudo rosdep init
 sudo rosdep update
 rosdep update
 rosdep install --from-paths src/yolo_ros --ignore-src -r -y
-colcon build --symlink-install
+colcon build --symlink-install --packages-skip sigverse_turtlebot3
 source ~/ros2_ws/install/setup.bash
 ```
 4. If you want to use CUDA, modify config files.....(Under construction)
