@@ -116,8 +116,8 @@ sudo ldconfig
 ### Install sigverse_ros_bridge
 In the terminal, execute the following command:
 ```sh
-cd ~/ros2_ws/src
 sudo apt install libncurses-dev
+cd ~/ros2_ws/src
 git clone https://github.com/SIGVerse/sigverse_ros_package.git
 ```
 
