@@ -2,7 +2,7 @@
 
 In this example, TurtleBot3 recognizes the pointing direction of the human avatar and rotates the Manipulator in that direction.
 
-Human detection is performed using yolo_ros(YOLO).  
+Human detection is performed using [yolo_ros](https://github.com/mgonzs13/yolo_ros)(YOLO).  
 
 ## Prerequisite
 Please refer [[here|Build-All-Packages]] to install and build required packages.  

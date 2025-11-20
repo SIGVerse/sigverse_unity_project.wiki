@@ -24,7 +24,8 @@ rosdep install --from-paths src/yolo_ros --ignore-src -r -y
 colcon build --symlink-install --packages-skip sigverse_turtlebot3
 source ~/ros2_ws/install/setup.bash
 ```
-4. If you want to use CUDA, modify config files.....(Under construction)
+4. If you want to use CUDA, modify config files.  
+Please change the YOLO "device" parameter in the launch file from "cpu" to "cuda:0".
 5. Download YOLO models
 ```sh
 mkdir ~/yolo_weights

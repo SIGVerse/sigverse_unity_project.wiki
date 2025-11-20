@@ -4,7 +4,7 @@ This example is a simple example that automatically grasps an object.
 
 TurtleBot3 has [OpenManipulator](http://emanual.robotis.com/docs/en/platform/turtlebot3/manipulation/#manipulation).
 
-Object detection is performed using yolo_ros(YOLO).  
+Object detection is performed using [yolo_ros](https://github.com/mgonzs13/yolo_ros)(YOLO).  
 
 The outline of the operation is as follows.
 
