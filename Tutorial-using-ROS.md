@@ -129,6 +129,7 @@ If you want to run the TurtleBot3 tutorials, please follow the steps in ROS2 Bui
 ```sh
 cd ~/ros2_ws
 colcon build --symlink-install --packages-skip sigverse_turtlebot3
+source ~/ros2_ws/install/setup.bash
 ```
 
 ### ROS2 Build – All Packages
