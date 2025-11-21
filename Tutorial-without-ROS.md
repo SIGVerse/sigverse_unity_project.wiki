@@ -1,5 +1,5 @@
 # Example Scenes without ROS
-## Execution of Unity Scene
+## Run the Unity Scene
 
 Please execute the following steps for the Unity example scene.
 

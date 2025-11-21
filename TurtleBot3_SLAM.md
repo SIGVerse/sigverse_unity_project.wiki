@@ -10,14 +10,14 @@ See [here](http://wiki.ros.org/gmapping) for an explanation of Gmapping.
 
 Start the Ubuntu side and then the Windows side.
 
-### Ubuntu side startup procedure
+### Ubuntu Side Startup Procedure
 
 Open a new terminal and run the following command:
 ```sh
 ros2 launch sigverse_turtlebot3 slam_launch.xml
 ```
 
-### Windows side startup procedure
+### Windows Side Startup Procedure
 
 Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/LaserDistanceSensor(.unity)] scene with reference to [[this page|Tutorial-using-ROS#unity-scene-execution]].
 

@@ -1,4 +1,4 @@
-# Grasping by keyboard
+# Grasping Using the Keyboard
 
 TurtleBot3 has OpenManipulator.
 
@@ -9,14 +9,14 @@ Please refer [here](https://www.stereolabs.com/zed-mini/) for camera specificati
 
 Start the Ubuntu side and then the Windows side.
 
-### Ubuntu side startup procedure
+### Ubuntu Side Startup Procedure
 
 Open a new terminal and run the following command:
 ```sh
 ros2 launch sigverse_turtlebot3 teleop_key_launch.xml
 ```
 
-### Windows side startup procedure
+### Windows Side Startup Procedure
 
 Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/OpenManipulator(.unity)] scene with reference to [[this page|Tutorial-using-ROS#unity-scene-execution]].
 

@@ -11,7 +11,7 @@ Execute the example scene according to the following steps.
 1. Double-click [Assets/SIGVerse/ExampleScenes/Playbacker/Playbacker(.unity)] on the [Project] tab to open the target scene.
 1. Click the play button at the top center of the Unity to play the scene.
 
-## Recording to a text file
+## Recording to a Text File
 
 1. Select [Text Recorder] for Mode.
 1. Make some settings such as [Output File].
@@ -23,7 +23,7 @@ Execute the example scene according to the following steps.
 Screenshot of the example scene. &emsp;(It might differ from the latest version)
 ![PlaybackTextRecording](./images/PlaybackTextRecording.png)
 
-## Playback from the text file
+## Playback from the Text File
 
 1. Select [Text Player] for Mode.
 1. Set the file path for recording to [Input File].

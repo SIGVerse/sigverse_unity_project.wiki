@@ -14,7 +14,7 @@ This tutorial can be run on a single Windows PC. However, multiple Unity editors
 
 # Prerequisites
 
-## Common prerequisites
+## Common Prerequisites
 
 This tutorial uses port number 7777 for network communication.
 * Make sure that anti-virus software does not block communication.
@@ -23,7 +23,7 @@ This tutorial uses port number 7777 for network communication.
 
 ## Prerequisites for Human (VR)
 
-### Windows environment
+### Windows Environment
 [[Basic requirements for using SIGVerse assets|Tutorial#system-requirements]] are needed.
 
 ### VR Headset
@@ -40,7 +40,7 @@ See [[here|Tutorial-using-ROS#system-requirements]] for details.
 
 # Environment Construction
 
-## Set the IP address and port number of the server
+## Set the Server’s IP Address and Port Number
 
 Open the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVR(.unity)] scene.  
 Configure the settings in the Unity Transport script attached to the NetworkManager object.  

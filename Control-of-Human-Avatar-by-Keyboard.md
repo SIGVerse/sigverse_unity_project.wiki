@@ -1,4 +1,4 @@
-# Control of a human avatar by keyboard
+# Control a Human Avatar with the Keyboard
 ## Startup Procedure
 
 Please execute the Unity example scene according to the following steps.
@@ -7,7 +7,7 @@ Please execute the Unity example scene according to the following steps.
 1. Double-click [Assets/SIGVerse/ExampleScenes/SIGVerseHouse/SIGVerseHouse(.unity)] on the [Project] tab to open the target scene.
 1. Click the play button at the top center of the Unity to play the scene.
 
-## Operation method
+## Usage
 
 You can operate the movement of the avatar by pressing arrow keys on the keyboard.
 

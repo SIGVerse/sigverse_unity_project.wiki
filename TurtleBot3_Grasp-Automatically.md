@@ -20,13 +20,13 @@ Please refer [[here|Build-All-Packages]] to install and build required packages.
 
 Start the Ubuntu side and then the Windows side.
 
-### Ubuntu side startup procedure
+### Ubuntu Side Startup Procedure
 
 Open a new terminal and run the following command:
 ```sh
 ros2 launch sigverse_turtlebot3 grasping_auto_launch.py
 ```
-### Windows side startup procedure
+### Windows Side Startup Procedure
 
 Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/OpenManipulator(.unity)] scene with reference to [[this page|Tutorial-using-ROS#unity-scene-execution]].
 
