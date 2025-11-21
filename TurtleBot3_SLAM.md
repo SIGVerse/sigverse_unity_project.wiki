@@ -1,9 +1,8 @@
-# Execute SLAM (Gmapping) with TurtleBot3
+# Execute SLAM with TurtleBot3
 
 This example performs SLAM using a Laser Distance Sensor.
 
-For the specifications of Laser Distance Sensor, please refer [here](http://emanual.robotis.com/docs/en/platform/turtlebot3/appendix_lds_01/#appendix-lds01).   
-See [here](http://wiki.ros.org/gmapping) for an explanation of Gmapping.
+For the specifications of Laser Distance Sensor, please refer [here](http://emanual.robotis.com/docs/en/platform/turtlebot3/appendix_lds_01/#appendix-lds01). 
 
 
 ## Startup Procedure
