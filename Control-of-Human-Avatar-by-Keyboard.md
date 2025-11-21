@@ -1,4 +1,4 @@
-# Control a Human Avatar with the Keyboard
+# Control Human Avatar with Keyboard
 ## Startup Procedure
 
 Please execute the Unity example scene according to the following steps.

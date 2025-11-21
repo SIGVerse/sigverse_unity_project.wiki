@@ -158,7 +158,7 @@ The Unity scene is executed as follows:
 
 ## Example Scenes
 
-* [[(TurtleBot3) Grasp by Keyboard|TurtleBot3_Grasp-by-Keyboard]]
+* [[(TurtleBot3) Grasp with Keyboard|TurtleBot3_Grasp-by-Keyboard]]
 * [[(TurtleBot3) SLAM|TurtleBot3_SLAM]]
 * [[(TurtleBot3) Recognize Human Pointing|TurtleBot3_Recognize-Human-Pointing]]
 * [[(TurtleBot3) Grasp Automatically|TurtleBot3_Grasp-Automatically]] #darknet_ros(YOLO)

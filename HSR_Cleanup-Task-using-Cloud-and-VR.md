@@ -59,7 +59,7 @@ The host can be switched on the login window.
 
 ![HSRCleanupVRHostSetting](./images/HSRCleanupVRHostSetting.png)
 
-# Human (VR) Execution procedure
+# Human (VR) Execution Procedure
 ## Startup Procedure
 
 1. Launch the VR software(e.g. Oculus software).
@@ -96,13 +96,13 @@ Windows &emsp;(It might differ from the latest version)
 [![Movie](https://img.youtube.com/vi/XhcOVdM-6OI/0.jpg)](https://www.youtube.com/watch?v=XhcOVdM-6OI)
 
 
-# Robot (ROS) Execution procedure
+# Robot (ROS) Execution Procedure
 
 ## Startup Procedure
 
 Start the Ubuntu side and then the Windows side.
 
-### Ubuntu side startup procedure
+### Ubuntu Side Startup Procedure
 
 Open a new terminal and run the following command:
 ```sh
@@ -114,7 +114,7 @@ To start rviz, execute the following command.
 ros2 launch sigverse_hsr_teleop_key teleop_key_rviz_launch.xml
 ```
 
-### Windows startup procedure
+### Windows Side Startup Procedure
 
 1. Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVR(.unity)] scene with reference to [[this page|Tutorial-using-ROS#unity-scene-execution]].
 1. Click the [Robot] button to log in as a robot.
