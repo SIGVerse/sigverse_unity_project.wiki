@@ -54,4 +54,4 @@ Windows side (grasped "clock") &emsp;(It might differ from the latest version)
 ---
 **Reference Video** &emsp;(It might differ from the latest version)  
 (Image recognition is slow because no GPU is used.)  
-[![Movie](https://img.youtube.com/vi/eZgu1bO7KMM/0.jpg)](https://www.youtube.com/watch?v=eZgu1bO7KMM)
+[![Movie](https://img.youtube.com/vi/UUSLbzot2lg/0.jpg)](https://www.youtube.com/watch?v=UUSLbzot2lg)

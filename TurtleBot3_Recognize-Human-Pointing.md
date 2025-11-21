@@ -38,4 +38,4 @@ Windows side &emsp;(It might differ from the latest version)
 
 ---
 **Reference Video** &emsp;(It might differ from the latest version)  
-[![Movie](https://img.youtube.com/vi/Fkb2CMNixvI/0.jpg)](https://www.youtube.com/watch?v=Fkb2CMNixvI)
+[![Movie](https://img.youtube.com/vi/riYd6QC-WXI/0.jpg)](https://www.youtube.com/watch?v=riYd6QC-WXI)
