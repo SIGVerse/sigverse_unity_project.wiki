@@ -121,10 +121,10 @@ cd ~/ros2_ws/src
 git clone https://github.com/SIGVerse/sigverse_ros_package.git
 ```
 
-### ROS2 Build – Core Packages
+### ROS2 Build - Core Packages
 
 The TurtleBot3 tutorials are skipped because this project uses YOLO and MoveIt.  
-If you want to run the TurtleBot3 tutorials, please follow the steps in ROS2 Build – All Packages.
+If you want to run the TurtleBot3 tutorials, please follow the steps in ROS2 Build - All Packages.
 
 ```sh
 cd ~/ros2_ws
@@ -132,7 +132,7 @@ colcon build --symlink-install --packages-skip sigverse_turtlebot3
 source ~/ros2_ws/install/setup.bash
 ```
 
-### ROS2 Build – All Packages
+### ROS2 Build - All Packages
 Please refer [[here|Build-All-Packages]] to build all packages.  
 
 # Execute Example Scenes with ROS
@@ -142,12 +142,12 @@ Before running the Unity example scene, you need to set the IP address for ROS o
 
 1. Check the IP address of the Ubuntu side.   
 Execute the following command in Ubuntu side to check the IP address.
-```sh
-hostname -I
-```
-2. Open the SIGVerse project in Unity.
-3. Click [SIGVerse]-[SIGVerse Settings] in the Unity menu to open the SIGVerse settings window.
-4. Enter the IP address of Ubuntu side in [Config file Settings]-[Rosbridge IP].   
+    ```sh
+    hostname -I
+    ```
+1. Open the SIGVerse project in Unity.
+1. Click [SIGVerse]-[SIGVerse Settings] in the Unity menu to open the SIGVerse settings window.
+1. Enter the IP address of Ubuntu side in [Config file Settings]-[Rosbridge IP].   
 (You can also change [Rosbridge Port] and [SIGVerse Bridge Port] in the same way.)
 
 ![SIGVerseSettings](./images/SIGVerseSettings.png)

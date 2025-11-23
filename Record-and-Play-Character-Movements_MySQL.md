@@ -11,26 +11,26 @@ You can download MySQL product from [here](https://dev.mysql.com/downloads/). (A
 You can use [MySQL Installer for Windows].
     - Setup Type: Developer Default
     - MySQL Root Password: Any
-2. Connect to the MySQL Server using MySQL Workbench.
-3. Paste the following command into the Query field.
-```sql
-CREATE DATABASE sigverse;
+1. Connect to the MySQL Server using MySQL Workbench.
+1. Paste the following command into the Query field.
+    ```sql
+    CREATE DATABASE sigverse;
 
-CREATE USER sigverse@'%' IDENTIFIED BY 'sigverse';
+    CREATE USER sigverse@'%' IDENTIFIED BY 'sigverse';
 
-GRANT ALL ON sigverse.* TO sigverse@'%';
+    GRANT ALL ON sigverse.* TO sigverse@'%';
 
-USE sigverse;
+    USE sigverse;
 
-CREATE TABLE `playbacker_motion_data` (
-   `recording_id` int NOT NULL,
-   `elapsed_time` int NOT NULL,
-   `data_type` int NOT NULL,
-   `motion_data` text NOT NULL,
-   PRIMARY KEY (`elapsed_time`,`data_type`,`recording_id`)
-) ENGINE=InnoDB DEFAULT CHARSET=UTF8MB4;
-```
-4. Execute [Query]-[Execute (All or Selection)].
+    CREATE TABLE `playbacker_motion_data` (
+    `recording_id` int NOT NULL,
+    `elapsed_time` int NOT NULL,
+    `data_type` int NOT NULL,
+    `motion_data` text NOT NULL,
+    PRIMARY KEY (`elapsed_time`,`data_type`,`recording_id`)
+    ) ENGINE=InnoDB DEFAULT CHARSET=UTF8MB4;
+    ```
+1. Execute [Query]-[Execute (All or Selection)].
 
 In the SIGVerse setting window, set to use MySQL.
 
@@ -42,7 +42,7 @@ In the SIGVerse setting window, set to use MySQL.
 Since an error occurs in the [Console] tab of the Unity editor, add the MySQL library to the Unity editor.
 
 1. Access [Download Site(Archived Versions)](https://downloads.mysql.com/archives/c-net/) of Connector/NET.
-1. Select [**8.0.15**] for [Product Version], [.NET & Mono] for [Operating System], and click [Download].　*NOT 8.0.44.
+1. Select [**8.0.15**] for [Product Version], [.NET & Mono] for [Operating System], and click [Download]. *NOT 8.0.44.
 1. When you unzip the downloaded zip file, confirm that MySql.Data.dll and Google.Protobuf.dll exist in the "v4.5.2" folder.
 1. Copy the two files by drag and drop into [Assets/Plugins] on the [Project] tab.
 1. Confirm that the error on the [Console] tab has disappeared.
