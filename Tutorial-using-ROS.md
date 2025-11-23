@@ -51,7 +51,7 @@ Then create the workspace (ros2_ws) by following the instructions on the page be
 https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutorial.html
 
 
-## ~~Installation of required libraries (using shell scripts)~~
+## ~~Install Required Libraries (using shell scripts)~~
 !! Underconstruction !!  
 ~~The following is a procedure for batch installation of libraries using a shell script.   
 If this procedure is performed, the subsequent manual installation steps are not necessary.   
@@ -66,9 +66,9 @@ chmod +x sigverse_setup.sh
 source ~/.bashrc
 ```
 
-## Installation of required libraries (manual)
+## Install Required Libraries (manual)
 
-### Add commands to .bashrc.
+### Add Commands to .bashrc.
 Add "~/ros2_ws/install/setup.bash" to .bashrc to simplify subsequent commands.   
 Be careful if you manage multiple ROS workspaces.
 ```sh
@@ -76,7 +76,7 @@ echo "source ~/ros2_ws/install/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
 
-### Install ROS2 packages
+### Install ROS2 Packages
 Start the terminal and execute the following command.
 ```sh
 sudo apt install -y ros-$ROS_DISTRO-rosbridge-suite
@@ -88,7 +88,7 @@ sudo apt install -y ros-$ROS_DISTRO-ros2-control ros-$ROS_DISTRO-ros2-controller
 sudo apt install -y ros-$ROS_DISTRO-moveit ros-$ROS_DISTRO-moveit-ros-perception ros-$ROS_DISTRO-moveit-ros-occupancy-map-monitor
 ```
 
-### Install Mongo C driver
+### Install Mongo C Driver
 In the terminal, execute the following command:
 ```sh
 cd ~/Downloads
@@ -100,7 +100,7 @@ cmake --build .
 sudo cmake --install .
 ```
 
-### Install Mongo C++ driver
+### Install Mongo C++ Driver
 In the terminal, execute the following command:
 ```sh
 cd ~/Downloads
@@ -158,7 +158,7 @@ The Unity scene is executed as follows:
 
 ## Example Scenes
 
-* [[(TurtleBot3) Grasp by Keyboard|TurtleBot3_Grasp-by-Keyboard]]
+* [[(TurtleBot3) Grasp with Keyboard|TurtleBot3_Grasp-by-Keyboard]]
 * [[(TurtleBot3) SLAM|TurtleBot3_SLAM]]
 * [[(TurtleBot3) Recognize Human Pointing|TurtleBot3_Recognize-Human-Pointing]]
 * [[(TurtleBot3) Grasp Automatically|TurtleBot3_Grasp-Automatically]] #darknet_ros(YOLO)

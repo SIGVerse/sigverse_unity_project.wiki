@@ -59,8 +59,7 @@ Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVRwithMotionRecorder(.uni
 **Reference Video** &emsp;(It might differ from the latest version)   
 [![Movie](https://img.youtube.com/vi/NMkl8-jXq-o/0.jpg)](https://www.youtube.com/watch?v=NMkl8-jXq-o)
 
-# Note
-## Object list related to recording
+# Note: Object List Related to Recording
 1. MotionRecorder(GameObject)
 1. MessagePlayback(GameObject)
 1. Add items to the Extra Message Destinations of ChatManager(script) of ChatManager(GameObject)

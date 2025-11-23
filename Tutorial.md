@@ -8,13 +8,13 @@ It is strongly recommended satisfying the [Unity 6.0 System Requirements](https:
 ![Unity Editor](./images/UnityEditor.png)
 
 # Environment Setup
-## Installation of Git for Windows
+## Install Git for Windows
 
 1. Open [Git for Windows page](https://gitforwindows.org/).
 1. Click [Download] to download and install the app.
 
 
-## Installation of Unity 3D
+## Install Unity 3D
 
 1. Open [Unity Hub download page](https://unity3d.com/get-unity/download).
 1. Click [Download Unity Hub] to download and install the Unity Hub.
@@ -25,7 +25,7 @@ It is strongly recommended satisfying the [Unity 6.0 System Requirements](https:
 (There is no need to add modules on the add module window)
 
 
-## Download of SIGVerse Unity Project
+## Download SIGVerse Unity Project
 
 1. Open [SIGVerse GitHub page](https://github.com/SIGVerse/unity_project).
 1. Download the zip with [Code]->[Download ZIP] and unzip it.   
@@ -33,8 +33,10 @@ However, if the file path is too long, you may not be able to unzip or run the U
 Please unzip it to a short directory such as "C:\SIGVerse".
 1. Change the folder name from "sigverse_unity_project-master" to "sigverse_unity_project".
 
+Note: Due to a known issue when using Quest 3, the OpenXR Plugin version is fixed to 1.15.1.  
+Version 1.16.0 causes the problem. (See [the related issue](https://issuetracker.unity3d.com/issues/xr-interaction-toolkit-xr-controllers-are-inverted-by-y-axis-when-using-meta-quest-3-with-openxr-plugin))
 
-## Opening the Unity Project
+## Open the Unity Project
 
 1. Click [Projects]-[ADD] in Unity Hub.
 1. Select the downloaded Unity project ([sigverse_unity_project]->[SIGVerseProject]) and click the [Select Folder] button.

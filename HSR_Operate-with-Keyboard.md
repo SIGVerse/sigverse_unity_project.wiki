@@ -1,10 +1,10 @@
-# Operate HSR with keyboard
+# Operate HSR with Keyboard
 
 ## Startup Procedure
 
 Start the Ubuntu side and then the Windows side.
 
-### Ubuntu side startup procedure
+### Ubuntu Side Startup Procedure
 
 Open a new terminal and run the following command:
 ```sh
@@ -16,7 +16,7 @@ To start rviz, execute the following command.
 ros2 launch sigverse_hsr_teleop_key teleop_key_rviz_launch.xml
 ```
 
-### Windows side startup procedure
+### Windows Side Startup Procedure
 
 Start the [Assets/SIGVerse/ExampleScenes/HSR/HsrTeleop(.unity)] scene with reference to [[this page|Tutorial-using-ROS#unity-scene-execution]].
 
