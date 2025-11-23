@@ -13,12 +13,8 @@ The procedure is as follows:
     ```sh
     cd ~/ros2_ws/src
     git clone https://github.com/mgonzs13/yolo_ros.git
-    sudo apt install python3-pip
     pip3 install -r yolo_ros/requirements.txt
     cd ~/ros2_ws
-    sudo rosdep init
-    sudo rosdep update
-    rosdep update
     rosdep install --from-paths src/yolo_ros --ignore-src -r -y
     colcon build --symlink-install --packages-skip sigverse_turtlebot3
     source ~/ros2_ws/install/setup.bash

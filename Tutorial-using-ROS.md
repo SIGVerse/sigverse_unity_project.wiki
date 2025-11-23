@@ -50,6 +50,13 @@ Please follow [the ROS 2 Humble Installation page](https://docs.ros.org/en/humbl
 Then create the workspace (ros2_ws) by following the instructions on the page below.  
 https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutorial.html
 
+After completing the steps above, run the following commands:
+```sh
+sudo rosdep init
+rosdep update
+sudo apt install libncurses-dev
+sudo apt install python3-pip
+```
 
 ## ~~Install Required Libraries (using shell scripts)~~
 !! Underconstruction !!  
@@ -116,7 +123,6 @@ sudo ldconfig
 ### Install sigverse_ros_bridge
 In the terminal, execute the following command:
 ```sh
-sudo apt install libncurses-dev
 cd ~/ros2_ws/src
 git clone https://github.com/SIGVerse/sigverse_ros_package.git
 ```
