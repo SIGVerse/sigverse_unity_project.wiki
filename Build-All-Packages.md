@@ -13,7 +13,9 @@ The procedure is as follows:
     ```sh
     cd ~/ros2_ws/src
     git clone https://github.com/mgonzs13/yolo_ros.git
-    pip3 install -r yolo_ros/requirements.txt
+    cd yolo_ros
+    git checkout ecdc718  # Tested commit
+    pip3 install -r requirements.txt
     cd ~/ros2_ws
     rosdep install --from-paths src/yolo_ros --ignore-src -r -y
     colcon build --symlink-install --packages-skip sigverse_turtlebot3
@@ -32,8 +34,9 @@ Please change the YOLO "device" parameter in the launch file from "cpu" to "cuda
 ## Clone the official TurtleBot3 packages
 ```sh
 cd ~/ros2_ws/src
-git clone --depth=1 --filter=blob:none --sparse -b humble https://github.com/ROBOTIS-GIT/turtlebot3_manipulation.git
+git clone --filter=blob:none --sparse -b humble https://github.com/ROBOTIS-GIT/turtlebot3_manipulation.git
 cd turtlebot3_manipulation
+git checkout 91492d7  # Tested commit
 git sparse-checkout set turtlebot3_manipulation_description
 ```
 
