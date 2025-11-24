@@ -31,7 +31,7 @@ Please change the YOLO "device" parameter in the launch file from "cpu" to "cuda
     wget https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo11n-pose.pt
     ```
 
-## Clone the official TurtleBot3 packages
+## Clone the Official TurtleBot3 Packages
 ```sh
 cd ~/ros2_ws/src
 git clone --filter=blob:none --sparse -b humble https://github.com/ROBOTIS-GIT/turtlebot3_manipulation.git
