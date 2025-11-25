@@ -8,7 +8,7 @@ It is also possible to use the CPU without installing CUDA, but the recognition 
 
 The procedure is as follows:
 1. If you want to use CUDA, install the NVIDIA driver and reboot.  
-(For details, please adjust according to your PC.)
+(For details, please adjust according to your PC, such as disabling Nouveau if necessary.)
 1. Install yolo_ros. Please follow the [official installation instructions](https://github.com/mgonzs13/yolo_ros) as the primary reference. For reference, the verified steps are shown below.
     ```sh
     cd ~/ros2_ws/src
