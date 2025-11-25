@@ -131,7 +131,7 @@ git clone https://github.com/SIGVerse/sigverse_ros_package.git
 
 ### ROS2 Build - Core Packages
 
-The TurtleBot3 tutorials are skipped because this project uses YOLO and MoveIt.  
+The core packages do not include yolo_ros or MoveIt, so the TurtleBot3 tutorials cannot be executed.  
 If you want to run the TurtleBot3 tutorials, please follow the steps in ROS2 Build - All Packages.
 
 ```sh
