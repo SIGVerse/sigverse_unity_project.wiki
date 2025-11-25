@@ -45,12 +45,14 @@ https://releases.ubuntu.com/jammy/
 1. After you have finished creating the VM, adjust the memory and processors in the Virtual Machine Settings. And also set the settings to use the Enhanced keyboard.
 
 
-## Install ROS Humble Hawksbill
+## Install ROS 2 Humble Hawksbill
+### Install ROS 2 Humble
 Please follow [the ROS 2 Humble Installation page](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html) and [the Configuring environment page](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Configuring-ROS2-Environment.html).  
 Then create the workspace (ros2_ws) by following the instructions on the page below.  
 https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutorial.html
 
-After completing the steps above, run the following commands:
+### Install Additional Dependencies
+Run the following commands:
 ```sh
 sudo rosdep init
 rosdep update
