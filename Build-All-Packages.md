@@ -7,7 +7,7 @@ CUDA must be installed on Ubuntu.
 It is also possible to use the CPU without installing CUDA, but the recognition speed will be significantly slower.
 
 The procedure is as follows:
-1. If you want to use CUDA, install the NVIDIA driver.  
+1. If you want to use CUDA, install the NVIDIA driver and reboot.  
 (For details, please adjust according to your PC.)
 1. Install yolo_ros. Please follow the [official installation instructions](https://github.com/mgonzs13/yolo_ros) as the primary reference. For reference, the verified steps are shown below.
     ```sh
