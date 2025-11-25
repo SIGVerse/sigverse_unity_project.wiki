@@ -54,8 +54,8 @@ After completing the steps above, run the following commands:
 ```sh
 sudo rosdep init
 rosdep update
-sudo apt install libncurses-dev
-sudo apt install python3-pip
+sudo apt install -y libncurses-dev
+sudo apt install -y python3-pip
 ```
 
 ## ~~Install Required Libraries (using shell scripts)~~
