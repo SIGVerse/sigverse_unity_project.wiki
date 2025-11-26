@@ -18,7 +18,7 @@ ros2 launch sigverse_turtlebot3 slam_launch.xml
 
 ### Windows Side Startup Procedure
 
-Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/LaserDistanceSensor(.unity)] scene with reference to [[this page|Tutorial-using-ROS#unity-scene-execution]].
+Start the [Assets/SIGVerse/ExampleScenes/Turtlebot3/SLAM(.unity)] scene with reference to [[this page|Tutorial-using-ROS#unity-scene-execution]].
 
 
 ## Run
