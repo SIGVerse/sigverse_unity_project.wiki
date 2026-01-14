@@ -109,6 +109,8 @@ cmake --build .
 sudo cmake --install .
 ```
 
+<!-- NOTE: This section is referenced from elsewhere, so a stable manual anchor is defined here. -->
+<a id="install-mongo-cpp-driver"></a>
 ### Install Mongo C++ Driver
 In the terminal, execute the following command:
 ```sh
