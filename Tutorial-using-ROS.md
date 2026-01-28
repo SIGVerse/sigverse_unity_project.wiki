@@ -60,16 +60,12 @@ sudo apt install -y libncurses-dev
 sudo apt install -y python3-pip
 ```
 
-## ~~Install Required Libraries (using shell scripts)~~
-!! Underconstruction !!  
-~~The following is a procedure for batch installation of libraries using a shell script.   
-If this procedure is performed, the subsequent manual installation steps are not necessary.   
-We have confirmed the operation with the standard installation of ROS Noetic.   
-Therefore, if the name of the ROS workspace is not catkin_ws, it will not install properly.   
-Please use with caution.~~
+## Install Required Libraries (using shell scripts)
+The following commands show a batch installation procedure for the required libraries using a shell script.  
+If you follow this procedure, the subsequent manual installation steps are not necessary.  
+Please note that the ROS 2 workspace name is ros2_ws.  
 ```sh
-!! Underconstruction !!
-wget https://raw.githubusercontent.com/SIGVerse/docker-ros/main/noetic/sigverse_setup.sh
+wget https://raw.githubusercontent.com/SIGVerse/docker-ros/main/humble/sigverse_setup.sh
 chmod +x sigverse_setup.sh
 ./sigverse_setup.sh
 source ~/.bashrc
