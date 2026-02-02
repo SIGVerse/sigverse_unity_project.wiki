@@ -39,5 +39,10 @@ wsl --shutdown
 It will permanently delete the Ubuntu WSL distribution and all data inside it. Do not run it during normal use.
 
 ```powershell
+wsl -l -v
+wsl --shutdown
 wsl --unregister Ubuntu-22.04
+wsl -l -v
 ```
+
+If you also want to remove the Ubuntu 22.04 package, uninstall Ubuntu 22.04 from the Windows Apps settings.
