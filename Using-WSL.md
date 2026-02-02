@@ -15,7 +15,7 @@ After starting Ubuntu, run the following commands inside Ubuntu (WSL).
 sudo apt update
 sudo apt install -y dbus-x11
 sudo dbus-uuidgen --ensure=/etc/machine-id
-echo 'if [ -z "$DBUS_SESSION_BUS_ADDRESS" ]; then eval "$(dbus-launch --sh-syntax --exit-with-session)"; fi' >> ~/.bashrc
+echo 'XDG_RUNTIME_DIR=${XDG_RUNTIME_DIR:-/run/user/$(id -u)}; export XDG_RUNTIME_DIR; if [ -z "${DBUS_SESSION_BUS_ADDRESS:-}" ] || [ ! -S "$XDG_RUNTIME_DIR/bus" ]; then unset DBUS_SESSION_BUS_ADDRESS; eval "$(dbus-launch --sh-syntax --exit-with-session)"; fi' >> ~/.bashrc
 source ~/.bashrc
 ```
 
