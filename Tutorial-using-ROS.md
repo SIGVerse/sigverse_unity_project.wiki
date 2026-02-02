@@ -44,6 +44,8 @@ https://releases.ubuntu.com/jammy/
 1. Create a New Virtual Machine using the downloaded ISO file.
 1. After you have finished creating the VM, adjust the memory and processors in the Virtual Machine Settings. And also set the settings to use the Enhanced keyboard.
 
+## Using WSL
+If you want to use WSL, please refer [[here|Using-WSL]].  
 
 ## Install ROS 2 Humble Hawksbill
 ### Install ROS 2 Humble (manual)
@@ -75,16 +77,6 @@ chmod +x install_ros2_humble.sh
 ./install_ros2_humble.sh
 ```
 
-### WSL Usage Notes
-
-If you want to use WSL, run the following commands to prevent gnome-terminal from failing when it is launched from ROS 2 launch files.
-```sh
-sudo apt update
-sudo apt install -y dbus-x11
-sudo dbus-uuidgen --ensure=/etc/machine-id
-echo 'eval "$(dbus-launch --sh-syntax --exit-with-session)"' >> ~/.bashrc
-source ~/.bashrc
-```
 
 ## Install Required Libraries (using shell scripts)
 The following commands show a batch installation procedure for the required libraries using a shell script.  

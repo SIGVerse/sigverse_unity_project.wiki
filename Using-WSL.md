@@ -1,0 +1,35 @@
+# Using WSL
+
+ROS 2 is generally recommended to be used on a native Ubuntu environment, but WSL can also be used for quick and simple verification tests.  
+Please refer to this as a reference only.  
+The following steps show how to install Ubuntu on WSL. After that, please install ROS 2 and SIGVerse.
+
+## Install Ubuntu on WSL
+
+Run PowerShell as Administrator, then execute the following command to install WSL and Ubuntu 22.04.
+```powershell
+wsl --install -d Ubuntu-22.04
+```
+After starting Ubuntu, run the following commands inside Ubuntu (WSL).
+```bash
+sudo apt update
+sudo apt install -y dbus-x11
+sudo dbus-uuidgen --ensure=/etc/machine-id
+echo 'if [ -z "$DBUS_SESSION_BUS_ADDRESS" ]; then eval "$(dbus-launch --sh-syntax --exit-with-session)"; fi' >> ~/.bashrc
+source ~/.bashrc
+```
+
+## Start Ubuntu
+
+Use the command below to start Ubuntu 22.04.
+```powershell
+wsl -d Ubuntu-22.04
+```
+
+## Stop WSL
+
+Use the command below to stop all running WSL distributions and the WSL virtual machine.
+```powershell
+wsl --shutdown
+```
+
