@@ -46,3 +46,16 @@ wsl -l -v
 ```
 
 If you also want to remove the Ubuntu 22.04 package, uninstall Ubuntu 22.04 from the Windows Apps settings.
+
+## Using CUDA
+To use CUDA on Ubuntu in WSL, install an appropriate NVIDIA driver on Windows and an appropriate CUDA Toolkit on Ubuntu.  
+In principle, follow the steps in the page below; however, the procedure appears to have issues (as of February 2026).  
+https://documentation.ubuntu.com/wsl/stable/howto/gpu-cuda/
+
+Run the following commands to add CUDA to your PATH:
+```bash
+echo 'export PATH=/usr/local/cuda/bin:$PATH' >> ~/.bashrc
+source ~/.bashrc
+```
+
+On the Ubuntu side, run `nvidia-smi` and `nvcc -V`, and confirm that they display the NVIDIA driver information and the CUDA Toolkit information.
