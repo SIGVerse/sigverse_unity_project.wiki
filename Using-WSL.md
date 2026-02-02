@@ -58,4 +58,4 @@ echo 'export PATH=/usr/local/cuda/bin:$PATH' >> ~/.bashrc
 source ~/.bashrc
 ```
 
-On the Ubuntu side, run `nvidia-smi` and `nvcc -V`, and confirm that they display the NVIDIA driver information and the CUDA Toolkit information.
+On the Ubuntu side, run `nvidia-smi` and `nvcc -V`, and confirm that they display the NVIDIA GPU/driver information and the CUDA Toolkit information.
