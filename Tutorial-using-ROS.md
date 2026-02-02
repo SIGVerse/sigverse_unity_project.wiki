@@ -46,18 +46,44 @@ https://releases.ubuntu.com/jammy/
 
 
 ## Install ROS 2 Humble Hawksbill
-### Install ROS 2 Humble
+### Install ROS 2 Humble (manual)
 Please follow [the ROS 2 Humble Installation page](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html) and [the Configuring environment page](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Configuring-ROS2-Environment.html).  
 Then create the workspace (ros2_ws) by following the instructions on the page below.  
 https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutorial.html
 
-### Install Additional Dependencies
-Run the following commands:
+And run the following commands:
 ```sh
+sudo apt install -y python3-rosdep
 sudo rosdep init
 rosdep update
 sudo apt install -y libncurses-dev
 sudo apt install -y python3-pip
+```
+
+### Install ROS 2 Humble (using shell scripts)
+If you prefer, you can also install ROS 2 Humble and set up `rosdep` using the following shell script:  
+https://github.com/SIGVerse/sigverse_unity_project/wiki/scripts/install_ros2_humble.sh
+
+> [!WARNING]
+> This script is provided as a reference. Depending on your environment (e.g., existing packages, network/proxy settings, or prior ROS installations), you may need to adjust the script before running it.
+> It is expected to work on a clean Ubuntu 22.04 environment, but it is not guaranteed for all setups.
+
+Run the script:
+```sh
+wget https://raw.githubusercontent.com/wiki/SIGVerse/sigverse_unity_project/scripts/install_ros2_humble.sh
+chmod +x install_ros2_humble.sh
+./install_ros2_humble.sh
+```
+
+### WSL Usage Notes
+
+If you want to use WSL, run the following commands to prevent gnome-terminal from failing when it is launched from ROS 2 launch files.
+```sh
+sudo apt update
+sudo apt install -y dbus-x11
+sudo dbus-uuidgen --ensure=/etc/machine-id
+echo 'eval "$(dbus-launch --sh-syntax --exit-with-session)"' >> ~/.bashrc
+source ~/.bashrc
 ```
 
 ## Install Required Libraries (using shell scripts)
