@@ -33,3 +33,11 @@ Use the command below to stop all running WSL distributions and the WSL virtual 
 wsl --shutdown
 ```
 
+## Uninstall Ubuntu
+
+**Warning**: This command is only for uninstalling Ubuntu.  
+It will permanently delete the Ubuntu WSL distribution and all data inside it. Do not run it during normal use.
+
+```powershell
+wsl --unregister Ubuntu-22.04
+```
