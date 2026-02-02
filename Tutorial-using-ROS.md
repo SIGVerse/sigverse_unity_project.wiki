@@ -75,6 +75,7 @@ Run the script:
 wget https://raw.githubusercontent.com/wiki/SIGVerse/sigverse_unity_project/scripts/install_ros2_humble.sh
 chmod +x install_ros2_humble.sh
 ./install_ros2_humble.sh
+source ~/.bashrc
 ```
 
 
