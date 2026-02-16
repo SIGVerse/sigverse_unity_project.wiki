@@ -30,7 +30,7 @@ This tutorial uses port number 7777 for network communication.
 You need to meet the system requirements for the VR headset to work.   
 It has been tested with **Meta Quest 2**.    
 
-Please install [Oculus Software](https://www.meta.com/quest/setup/) to use Meta Headsets. [Meta Oculus Link](https://support.oculus.com/articles/headsets-and-accessories/oculus-link/index-oculus-link) is also required.   
+Please install [Meta Horizon Link](https://www.meta.com/help/quest/509273027107091/) to use Meta Headsets.  
 
 ## Prerequisites for Robot (ROS)
 
@@ -40,7 +40,7 @@ See [[here|Tutorial-using-ROS#system-requirements]] for details.
 
 # Environment Construction
 
-## Set the Server’s IP Address and Port Number
+## Set the Server's IP Address and Port Number
 
 Open the [Assets/SIGVerse/ExampleScenes/HSR/HsrCleanupVR(.unity)] scene.  
 Configure the settings in the Unity Transport script attached to the NetworkManager object.  
